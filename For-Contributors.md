@@ -28,7 +28,7 @@ Our project uses the ASM java library to generate Java VM bytecode.
 
 1. Create a class extends from `php.runtime.ext.support.Extension`.
 
-```
+```java
 package com.example;
 
 import php.runtime.env.CompileScope;
