@@ -59,7 +59,7 @@ To do that, you can use the next classes:
 
 We recomend you to use `BaseWrapper` in most cases. The next, I will show you how it use:
 
-```
+```java
 package org.develnext.jphp.ext.javafx.classes.paint;
 
 import javafx.scene.paint.Color;
