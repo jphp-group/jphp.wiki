@@ -26,6 +26,29 @@ Our project uses the ASM java library to generate Java VM bytecode.
 
 ### How create Extension?
 
+You need to know about the `php.runtime.Memory` class, before we will start.
+
+#### Memory
+
+This is the basic class for values in JPHP, it's abstract and has a few child classes. PHP is a dynamic type language, however it has inner types: `int`, `bool`, `string`, `double`, `object`, `array`, `null`. JPHP stores values as objects of classes that implement the abstract `Memory` class:
+
++ `php.runtime.memory.LongMemory` - for int values,
++ `php.runtime.memory.DoubleMemory` - for double values,
++ `php.runtime.memory.NullMemory` - for null,
++ `php.runtime.memory.FalseMemory` - for false,
++ `php.runtime.memory.TrueMemory` - for true,
++ `php.runtime.memory.StringMemory` - for string values,
++ `php.runtime.memory.ArrayMemory` - for arrays,
++ `php.runtime.memory.ObjectMemory` - for objects.
+
+When you will create extension, you need to use these classes to pass or return values. The all classes have convenient constructors and static methods to create values, for example:
+
+```
+Memory value = LongMemory.valueOf(33);
+Memory value = new StringMemory("foobar"); 
+Memory value = StringMemory.valueOf("foobar");
+```
+
 1. Create a class extends from `php.runtime.ext.support.Extension`.
 
 ```java
