@@ -15,4 +15,11 @@ dependencies {
 }
 ```
 
-Also you need to create the `JPHP-INF/extensions.list` file with names of your Extension classes (read about it here: [For Contributors](https://github.com/jphp-compiler/jphp/wiki/For-Contributors))
+Also you need to create the `JPHP-INF/extensions.list` file with names of your Extension classes (read about it here: [For Contributors](https://github.com/jphp-compiler/jphp/wiki/For-Contributors)), for example:
+
+> in extensions.list
+
+```
+com.example.my.ext.MyExtension1
+com.example.my.ext.MyExtension2
+```
