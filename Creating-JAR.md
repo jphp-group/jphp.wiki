@@ -36,3 +36,6 @@ mainClassName = 'php.runtime.launcher.StandaloneLauncher'
 ```
 
 And run your app via `gradle run`.
+
+
+To build JAR, use the `gradle dist` command and see the result in `build/` directories.
