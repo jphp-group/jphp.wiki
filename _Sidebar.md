@@ -1,5 +1,4 @@
 - **[Home](Home)**
-  - [About](About)
   - [Features](Features)
 - **[Installation](Installation)**
   - [Getting started](Getting-started)
