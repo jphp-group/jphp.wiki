@@ -6,7 +6,8 @@ Create a build.gradle:
 apply plugin: 'java'
 
 repositories {
-   maven { url: 'http://repo.develnext.org/repository/internal' }
+   maven { url: 'https://dl.bintray.com/dim-s/maven' }
+   mavenCentral()
 }
 
 dependencies {
