@@ -3,6 +3,8 @@
   - [Features](Features)
 - **[Installation](Installation)**
   - [IntelliJ IDEA](Installation-(IntelliJ-IDEA))
+  - [Eclipse](Installation-(Eclipse))
+  - [NetBeans](Installation-(NetBeans))
   - [Create first application](Your-first-application)
 - **[Extensions](Extensions)**
   - [For Contributors](For-Contributors)
