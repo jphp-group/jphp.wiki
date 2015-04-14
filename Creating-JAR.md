@@ -24,6 +24,11 @@ buildscript {
 apply plugin: 'php'
 apply plugin: 'application'
 
+repositories {
+    maven { url 'https://dl.bintray.com/dim-s/maven' }
+    mavenCentral()
+}
+
 dependencies {
     compile "org.develnext:jphp-zend-ext:$jphpVersion" // legacy zend classes and functions
     compile 'org.develnext:jphp-json-ext:$jphpVersion' // json support
