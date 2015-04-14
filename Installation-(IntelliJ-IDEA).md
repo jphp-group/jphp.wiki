@@ -8,3 +8,5 @@
 - Thats all!
 
 Double-click on "exampleStart" task for start example project or double-click on "jar" for build example project jar arhive.
+
+Then you can create [first application](Your-first-application)
