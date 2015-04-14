@@ -2,7 +2,7 @@
   - [About](About)
   - [Features](Features)
 - **[Installation](Installation)**
-  - [Getting started](Your-first-application)
+  - [Getting started](Getting-started)
   - [IntelliJ IDEA](Installation-(IntelliJ-IDEA))
   - [Eclipse](Installation-(Eclipse))
   - [NetBeans](Installation-(NetBeans))
