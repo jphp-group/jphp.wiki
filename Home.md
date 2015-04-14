@@ -1,4 +1,10 @@
 JPHP Wiki
+----------
 
-- [Installation (IntelliJ-IDEA)](https://github.com/jphp-compiler/jphp/wiki/Installation-(IntelliJ-IDEA))
-- [For Contributors](https://github.com/jphp-compiler/jphp/wiki/For-Contributors)
+- [Home](Home)
+- Installation
+  - [IntelliJ IDEA](Installation-(IntelliJ-IDEA))
+  - [Create first application](Your-first-application)
+- Extensions
+  - [For Contributors](For-Contributors)
+  - [Create Extension](Create-extension)
