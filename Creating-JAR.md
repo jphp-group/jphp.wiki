@@ -8,7 +8,9 @@ We will consider the second way. Create a simple jphp project via build.gradle l
 **Change your `build.gradle`** 
 
 ```
-def jphpVersion = "0.6.2"
+ext {
+  jphpVersion = "0.6.+"
+}
 
 buildscript {
     repositories {
@@ -17,7 +19,7 @@ buildscript {
     }
 
     dependencies {
-         classpath "org.develnext:jphp-gradle-plugin:$jphpVersion"
+         classpath "org.develnext:jphp-gradle-plugin:{$project.jphpVersion}"
     }
 }
 
@@ -30,11 +32,11 @@ repositories {
 }
 
 dependencies {
-    compile "org.develnext:jphp-zend-ext:$jphpVersion" // legacy zend classes and functions
-    compile 'org.develnext:jphp-json-ext:$jphpVersion' // json support
-    compile 'org.develnext:jphp-xml-ext:$jphpVersion' // xml library
-    compile 'org.develnext:jphp-gdx-ext:$jphpVersion' // libgdx wrapper
-    compile 'org.develnext:jphp-jsoup-ext:$jphpVersion' // library for site parsing in jQuery style
+    compile "org.develnext:jphp-zend-ext:{$project.jphpVersion}" // legacy zend classes and functions
+    compile 'org.develnext:jphp-json-ext:{$project.jphpVersion}' // json support
+    compile 'org.develnext:jphp-xml-ext:{$project.jphpVersion}' // xml library
+    compile 'org.develnext:jphp-gdx-ext:{$project.jphpVersion}' // libgdx wrapper
+    compile 'org.develnext:jphp-jsoup-ext:{$project.jphpVersion}' // library for site parsing in jQuery style
 }
 
 mainClassName = 'php.runtime.launcher.StandaloneLauncher'
