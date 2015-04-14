@@ -1,9 +1,9 @@
-- [Home](Home)
+- **[Home](Home)**
   - [About](About)
   - [Features](Features)
-- [Installation](Installation)
+- **[Installation](Installation)**
   - [IntelliJ IDEA](Installation-(IntelliJ-IDEA))
   - [Create first application](Your-first-application)
-- [Extensions](Extensions)
+- **[Extensions](Extensions)**
   - [For Contributors](For-Contributors)
   - [Create Extension](Create-extension)
