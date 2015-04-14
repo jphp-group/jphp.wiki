@@ -53,3 +53,7 @@ To build JAR, use the `gradle dist` command and see the result in `build/` direc
 ---
 
 * This is experemental feature.
+
+#### What about class loading?
+
+In this case, you don't need use a class loader to using your classes. JPHP Gradle plugin create a class map and load your classes, functions and constants automatically.
