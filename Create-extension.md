@@ -15,7 +15,7 @@ dependencies {
 }
 ```
 
-Also you need to create the `JPHP-INF/extensions.list` file with names of your Extension classes (read about it here: [For Contributors](https://github.com/jphp-compiler/jphp/wiki/For-Contributors)), for example:
+Also you need to create the `JPHP-INF/extensions.list` file with full names of your Extension classes (read about it here: [For Contributors](https://github.com/jphp-compiler/jphp/wiki/For-Contributors)), for example:
 
 > in extensions.list
 
@@ -23,3 +23,5 @@ Also you need to create the `JPHP-INF/extensions.list` file with names of your E
 com.example.my.ext.MyExtension1
 com.example.my.ext.MyExtension2
 ```
+
+The JPHP Launcher will use this config to load and register your extensions automatically if they declares in the dependencie's section. 
