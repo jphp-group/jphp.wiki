@@ -2,10 +2,10 @@
   - [About](About)
   - [Features](Features)
 - **[Installation](Installation)**
+  - [Create first application](Your-first-application)
   - [IntelliJ IDEA](Installation-(IntelliJ-IDEA))
   - [Eclipse](Installation-(Eclipse))
   - [NetBeans](Installation-(NetBeans))
-  - [Create first application](Your-first-application)
 - **[Extensions](Extensions)**
   - [For Contributors](For-Contributors)
   - [Create Extension](Create-extension)
