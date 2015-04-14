@@ -3,4 +3,4 @@ You can read another installation guides, if you use target IDEs:
 - [Eclipse](Installation-(Eclipse))
 - [NetBeans](Installation-(NetBeans))
 
-See [Getting Started](Getting-started) for manual installation.
+Then see [Getting Started](Getting-started)
