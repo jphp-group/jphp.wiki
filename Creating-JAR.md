@@ -9,17 +9,17 @@ We will consider the second way. Create a simple jphp project via build.gradle l
 
 ```
 ext {
-  jphpVersion = "0.6.+"
+    jphpVersion = "0.6.+"
 }
 
 buildscript {
     repositories {
-         maven { url 'https://dl.bintray.com/dim-s/maven' }
-         mavenCentral()
+        maven { url 'https://dl.bintray.com/dim-s/maven' }
+        mavenCentral()
     }
 
     dependencies {
-         classpath "org.develnext:jphp-gradle-plugin:{$project.jphpVersion}"
+        classpath "org.develnext:jphp-gradle-plugin:0.6.+"
     }
 }
 
@@ -32,17 +32,24 @@ repositories {
 }
 
 dependencies {
-    compile "org.develnext:jphp-zend-ext:{$project.jphpVersion}" // legacy zend classes and functions
-    compile 'org.develnext:jphp-json-ext:{$project.jphpVersion}' // json support
-    compile 'org.develnext:jphp-xml-ext:{$project.jphpVersion}' // xml library
-    compile 'org.develnext:jphp-gdx-ext:{$project.jphpVersion}' // libgdx wrapper
-    compile 'org.develnext:jphp-jsoup-ext:{$project.jphpVersion}' // library for site parsing in jQuery style
+    compile "org.develnext:jphp-runtime:$project.jphpVersion"
+
+    compile "org.develnext:jphp-zend-ext:$project.jphpVersion" // legacy zend classes and functions
+    compile "org.develnext:jphp-json-ext:$project.jphpVersion" // json support
+    compile "org.develnext:jphp-xml-ext:$project.jphpVersion" // xml library
+    compile "org.develnext:jphp-gdx-ext:$project.jphpVersion" // libgdx wrapper
+    compile "org.develnext:jphp-jsoup-ext:$project.jphpVersion" // library for site parsing in jQuery style
 }
 
 mainClassName = 'php.runtime.launcher.StandaloneLauncher'
 ```
 
+**Move `bootstrap.php` to `src/main/php` directory** (IMPORTANT!)
+
 And run your app via `gradle run`.
 
-
 To build JAR, use the `gradle dist` command and see the result in `build/` directories.
+
+---
+
+* This is experemental feature.
