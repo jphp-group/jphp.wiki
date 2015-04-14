@@ -1,8 +1,6 @@
 PHP Compiler for JVM
 ====================
 
-[![Build Status](https://travis-ci.org/jphp-compiler/jphp.svg?branch=master)](https://travis-ci.org/jphp-compiler/jphp) [ ![Download](https://api.bintray.com/packages/dim-s/maven/jphp-compiler/images/download.svg) ](https://bintray.com/dim-s/maven/jphp-compiler/_latestVersion)
-
 JPHP is a new implementation for PHP which uses the Java VM. It supports many features of the PHP language (5.6+).
 
 How does it work? JPHP is a compiler like `javac`, it compiles php sources to JVM bytecode and then
