@@ -14,7 +14,7 @@ ext {
 
 buildscript {
     repositories {
-        maven { url 'https://dl.bintray.com/dim-s/maven' }
+        jcenter()
         mavenCentral()
     }
 
@@ -27,7 +27,7 @@ apply plugin: 'php'
 apply plugin: 'application'
 
 repositories {
-    maven { url 'https://dl.bintray.com/dim-s/maven' }
+    jcenter()
     mavenCentral()
 }
 
