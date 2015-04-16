@@ -10,11 +10,10 @@ This is a simple way to try JPHP.
 ```
 build.gradle
 src/
-    main/
-        resources/
-            JPHP-INF/
-                launcher.conf
-            bootstrap.php
+   JPHP-INF/
+      launcher.conf
+      .bootstrap.php
+   MyFirstClass.php
 ```
 
 **Change the gradle build file - `build.gradle`**:
@@ -25,6 +24,10 @@ apply plugin: 'application'
 repositories {
     jcenter()
     mavenCentral()
+}
+
+sourceSets {
+    main.resources.srcDirs = ['src']
 }
 
 dependencies {
@@ -40,13 +43,7 @@ dependencies {
 mainClassName = 'php.runtime.launcher.Launcher'
 ```
 
-**In the `launcher.conf` add the next line**:
-
-```
-bootstrap.file = bootstrap.php
-```
-
-**In the `bootstrap.php` write any php code**:
+**In the `JPHP-INF/.bootstrap.php` write any php code**:
 
 ```php
 <?php echo "Hello World";
@@ -57,3 +54,5 @@ bootstrap.file = bootstrap.php
 ```
 gradle run
 ```
+
+By default Launcher uses a special class loader to load your classes from the src directory. 
