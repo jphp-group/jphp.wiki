@@ -6,7 +6,7 @@ Create a build.gradle:
 apply plugin: 'java'
 
 repositories {
-   maven { url: 'https://dl.bintray.com/dim-s/maven' }
+   jcenter()
    mavenCentral()
 }
 
