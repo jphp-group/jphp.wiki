@@ -17,7 +17,7 @@ foreach ($newsHeadlines as $element) {
 }
 ```
 
-Use the static `Jsoup::parse(string $html)` method, or `Jsoup::parse(string $html, string $baseUri) if the page came from the web.
+Use the static `Jsoup::parse(string $html)` method, or `Jsoup::parse(string $html, string $baseUri)` if the page came from the web.
 
 ```php
 $html = "<html><head><title>First parse</title></head>
