@@ -59,7 +59,7 @@ foreach ($links as $link) {
 }
 ```
 
-*Use selector-syntax to find elements*
+*Use selector-syntax to find elements:*
 
 ```php
 $input = "/tmp/input.html";
