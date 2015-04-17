@@ -17,17 +17,17 @@ foreach ($newsHeadlines as $element) {
 }
 ```
 
-Use the static `Jsoup::parse(string $html)` method, or `Jsoup::parse(string $html, string $baseUri)` if the page came from the web.
+Use the static `Jsoup::parseText(string $html)` method, or `Jsoup::parseText(string $html, string $baseUri)` if the page came from the web.
 
 ```php
 $html = "<html><head><title>First parse</title></head>
          <body><p>Parsed HTML into a doc.</p></body></html>";
-$doc = Jsoup::parse($html);
+$doc = Jsoup::parseText($html);
 
 echo $doc->title();
 ```
 
-*Loading document form url with parameters:*
+*Load document form an url with parameters:*
 
 ```php
 $doc = Jsoup::connect("http://example.com")
@@ -36,4 +36,10 @@ $doc = Jsoup::connect("http://example.com")
   ->cookie("auth", "token")
   ->timeout(3000) // 3 sec
   ->post();
+```
+
+*Load a Document from a File:*
+
+```php
+$doc = Jsoup::parse('path/to/file.html', 'UTF-8', 'http://mysite.com');
 ```
