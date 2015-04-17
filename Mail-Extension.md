@@ -36,5 +36,9 @@ $email->setTextMessage('Foobar');
 // Add attachment using file, also you can use php\io\Stream objects.
 $email->attach('path/to/file', 'image/jpeg', 'My Picture');
 
-$email->send($backend);
+try {
+   $messageId = $email->send($backend);
+} catch (Exception $e) {
+   // error ...
+}
 ```
