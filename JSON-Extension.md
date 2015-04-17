@@ -1,4 +1,4 @@
-Standard library
+API: [http://jphp-docs.readthedocs.org/en/latest/api_en/php/format/JsonProcessor/](http://jphp-docs.readthedocs.org/en/latest/api_en/php/format/JsonProcessor/
 
 #### Usage
 
