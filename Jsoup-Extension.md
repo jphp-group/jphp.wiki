@@ -26,3 +26,14 @@ $doc = Jsoup::parse($html);
 
 echo $doc->title();
 ```
+
+*Loading document form url with parameters:*
+
+```php
+$doc = Jsoup::connect("http://example.com")
+  ->data("query", "Java")
+  ->userAgent("Mozilla")
+  ->cookie("auth", "token")
+  ->timeout(3000) // 3 sec
+  ->post();
+```
