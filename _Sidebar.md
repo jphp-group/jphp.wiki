@@ -7,5 +7,13 @@
   - [Eclipse](Installation-(Eclipse))
   - [NetBeans](Installation-(NetBeans))
 - **[Extensions](Extensions)**
+  - [Standard Extensions](Standard-Extensions)
+    - [Core](Core-Extension)
+    - [XML](XML-Extension)
+    - [LibGDX](GDX-Extension)
+    - [Jsoup](Jsoup-Extension)
+    - [JSON](JSON-Extension)
+    - [Mail](Mail-Extension)
+    - [Zend](Zend-Extension)
   - [For Contributors](For-Contributors)
   - [Create Extension](Create-extension)
