@@ -9,10 +9,20 @@ Jsoup is a library for working with real-world HTML. It provides a very convenie
 ```php
 use php\jsoup\Jsoup;
 
-$doc = Jsoup::connect("http://en.wikipedia.org/").get();
+$doc = Jsoup::connect("http://en.wikipedia.org/")->get();
 $newsHeadlines = $doc->select("#mp-itn b a");
 
 foreach ($newsHeadlines as $element) {
    echo "- {$element->text()}\n";
 }
+```
+
+Use the static `Jsoup::parse(string $html)` method, or `Jsoup::parse(string $html, string $baseUri) if the page came from the web.
+
+```php
+$html = "<html><head><title>First parse</title></head>
+         <body><p>Parsed HTML into a doc.</p></body></html>";
+$doc = Jsoup::parse($html);
+
+echo $doc->title();
 ```
