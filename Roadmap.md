@@ -1,0 +1,2 @@
+- Add DBAL extension (like PDO, JDBC, Doctrine DBAL).
+- Implement simple debugger/logger with GUI client based on jphp + swing.
