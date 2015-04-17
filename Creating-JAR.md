@@ -43,10 +43,7 @@ dependencies {
 
 mainClassName = 'php.runtime.launcher.StandaloneLauncher'
 ```
-
-**Move `bootstrap.php` to `src/main/php` directory** (IMPORTANT!)
-
-And run your app via `gradle run`.
+Run your app via `gradle run`.
 
 To build JAR, use the `gradle dist` command and see the result in `build/` directories.
 
