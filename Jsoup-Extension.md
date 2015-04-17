@@ -4,7 +4,7 @@ Jsoup is a library for working with real-world HTML. It provides a very convenie
 
 #### Usage
 
-*Getting and parsing text of url*
+*Getting and parsing text of url:*
 
 ```php
 use php\jsoup\Jsoup;
