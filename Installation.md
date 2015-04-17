@@ -1,3 +1,9 @@
+Requirements:
+- Java Development Kit: http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html#javasejdk
+- Gradle: https://gradle.org/downloads/
+
+* After JDK installation make sure to create JAVA_HOME variable.
+
 You can read another installation guides, if you use target IDEs:
 - [IntelliJ IDEA](Installation-(IntelliJ-IDEA))
 - [Eclipse](Installation-(Eclipse))
