@@ -15,7 +15,7 @@ $point = $processor->parse('{"x": 100, "y": 200}');
 // Format to json string, like json_encode().
 echo $processor->format($point);
 
-// Alse, you can format to php\io\Stream
+// Also, you can format to php\io\Stream
 $processor->formatTo($point, Stream::of('path/to/file.json', 'w+'));
 ```
 
