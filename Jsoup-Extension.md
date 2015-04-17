@@ -58,3 +58,17 @@ foreach ($links as $link) {
   $linkText = $link->text();
 }
 ```
+
+*Use selector-syntax to find elements*
+
+```php
+$input = "/tmp/input.html";
+$doc = Jsoup::parse($input, "UTF-8", "http://example.com/");
+
+$links = $doc->select("a[href]"); // a with href
+$pngs = $doc->select("img[src$=.png]"); // img with src ending .png
+
+$masthead = $doc->select("div.masthead").first();  // div with class=masthead
+
+$resultLinks = $doc->select("h3.r > a"); // direct a after h3
+```
