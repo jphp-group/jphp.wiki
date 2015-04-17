@@ -41,5 +41,20 @@ $doc = Jsoup::connect("http://example.com")
 *Load a Document from a File:*
 
 ```php
-$doc = Jsoup::parse('path/to/file.html', 'UTF-8', 'http://mysite.com');
+$doc = Jsoup::parse('path/to/file.html', 'UTF-8', 'http://mysite.com/');
+```
+
+*Use DOM methods to navigate a document:*
+
+```php
+$input = "/tmp/input.html";
+$doc = Jsoup::parse($input, "UTF-8", "http://example.com/");
+
+$content = $doc->select("#content");
+$links   = $content->select("a");
+
+foreach ($links as $link) {
+  $linkHref = $link->attr("href");
+  $linkText = $link->text();
+}
 ```
