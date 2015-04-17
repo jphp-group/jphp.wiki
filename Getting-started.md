@@ -56,3 +56,7 @@ gradle run
 ```
 
 By default Launcher uses a special class loader to load your classes from the src directory. 
+
+### What about class loading?
+
+The launcher uses an internal class loader to load your classes, it tries to find and load classes in classpath (resources).
