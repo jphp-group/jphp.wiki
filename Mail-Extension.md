@@ -1,6 +1,6 @@
 API: [http://jphp-docs.readthedocs.org/en/latest/api_en/php/mail/](http://jphp-docs.readthedocs.org/en/latest/api_en/php/mail/)
 
-A simple extension for sending mail via a smtp server.
+A simple extension for sending mail via an smtp server.
 
 #### How to use?
 
