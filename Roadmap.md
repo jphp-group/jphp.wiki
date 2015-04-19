@@ -1,2 +1,3 @@
-- Add DBAL extension (like PDO, JDBC, Doctrine DBAL).
-- Implement simple debugger/logger with GUI client based on jphp + swing.
+- **[DONE]** Add DBAL extension (like PDO, JDBC, Doctrine DBAL)
+- Implement simple debugger/logger with GUI client based on jphp + swing
+- Implement embedded web server and router for JPHP as an extension (maybe based on Spark)
