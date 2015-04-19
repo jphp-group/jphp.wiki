@@ -14,6 +14,7 @@
     - [Jsoup](Jsoup-Extension)
     - [JSON](JSON-Extension)
     - [Mail](Mail-Extension)
+    - [SQL](SQL-Extension)
     - [Zend](Zend-Extension)
   - [For Contributors](For-Contributors)
   - [Create Extension](Create-extension)
