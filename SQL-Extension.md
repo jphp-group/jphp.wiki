@@ -36,5 +36,5 @@ use php\sql\SqlDriverManager;
 
 SqlDriverManager::install('sqlite');
 
-$conn = SqlDriverManager::getConnection('sqlite:example.db');
+$conn = SqlDriverManager::getConnection('sqlite:example.db'); // JDBC url without `jdbc:` prefix
 ```
