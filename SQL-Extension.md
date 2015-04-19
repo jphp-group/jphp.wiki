@@ -38,3 +38,21 @@ SqlDriverManager::install('sqlite');
 
 $conn = SqlDriverManager::getConnection('sqlite:example.db'); // JDBC url without `jdbc:` prefix
 ```
+
+Work with your database:
+
+```php
+use php\sql\SqlResult;
+use php\util\Flow;
+
+$conn->query('create table person (id integer, name string)')->update();
+$conn->query("insert into person values(?, ?)", [1, 'leo'])->update();
+$conn->query("insert into person values(?, ?)", [2, 'yui'])->update();
+
+// We have used Flow class from JPHP standard library to lazy iterate on the results.
+$array = Flow::of($conn->query('select * from person'))
+    ->map(function (SqlResult $result) { return $result->toArray(); })
+    ->toArray();
+
+var_dump($array);
+```
