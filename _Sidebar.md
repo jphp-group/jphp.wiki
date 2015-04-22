@@ -6,6 +6,7 @@
   - [IntelliJ IDEA](Installation-(IntelliJ-IDEA))
   - [Eclipse](Installation-(Eclipse))
   - [NetBeans](Installation-(NetBeans))
+- **[Zend PHP to JPHP](Migration-Guide)**
 - **[Extensions](Extensions)**
   - [Standard Extensions](Standard-Extensions)
     - [Core](Core-Extension)
