@@ -6,7 +6,6 @@ There is an jphp extension to develop web servers (http and https).
 ### Usage
 
 ```php
-use php\io\Stream;
 use php\webserver\WebRequest;
 use php\webserver\WebResponse;
 use php\webserver\WebServer;
@@ -17,7 +16,7 @@ $server->setPort(8080);
 $server->setIsolated(true);
 $server->setHotReload(true);
 
-$server->setRoute(function (WebRequest $request, WebResponse $response) use ($production) {
+$server->setRoute(function (WebRequest $request, WebResponse $response) {
     echo "Hello World!";
 });
 
