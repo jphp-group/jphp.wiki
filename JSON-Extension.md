@@ -1,4 +1,6 @@
-API: [http://jphp-docs.readthedocs.org/en/latest/api_en/php/format/JsonProcessor/](http://jphp-docs.readthedocs.org/en/latest/api_en/php/format/JsonProcessor/)
+- Since: **0.6.3**
+- Dependency: `org.develnext:jphp-json-ext`
+- API: [http://jphp-docs.readthedocs.org/en/latest/api_en/php/format/JsonProcessor/](http://jphp-docs.readthedocs.org/en/latest/api_en/php/format/JsonProcessor/)
 
 #### Usage
 
