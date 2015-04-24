@@ -1,0 +1,25 @@
+PHP 5.6: calendar extension
+-----------------
+
+### Functions
+
+| Function name | JPHP | Extension |
+| ------------: | :--: | :-------- |
+| ~~*cal_days_in_month*~~ | - | - | 
+| ~~*cal_from_jd*~~ | - | - | 
+| ~~*cal_info*~~ | - | - | 
+| ~~*cal_to_jd*~~ | - | - | 
+| ~~*easter_date*~~ | - | - | 
+| ~~*easter_days*~~ | - | - | 
+| ~~*frenchtojd*~~ | - | - | 
+| ~~*gregoriantojd*~~ | - | - | 
+| ~~*jddayofweek*~~ | - | - | 
+| ~~*jdmonthname*~~ | - | - | 
+| ~~*jdtofrench*~~ | - | - | 
+| ~~*jdtogregorian*~~ | - | - | 
+| ~~*jdtojewish*~~ | - | - | 
+| ~~*jdtojulian*~~ | - | - | 
+| ~~*jdtounix*~~ | - | - | 
+| ~~*jewishtojd*~~ | - | - | 
+| ~~*juliantojd*~~ | - | - | 
+| ~~*unixtojd*~~ | - | - | 
