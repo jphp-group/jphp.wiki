@@ -17,7 +17,6 @@
     - [[PHP ereg]]
     - [[PHP filter]]
     - [[PHP ftp]]
-    - [[PHP gmp]]
     - [[PHP hash]]
     - [[PHP iconv]]
     - [[PHP json]]
