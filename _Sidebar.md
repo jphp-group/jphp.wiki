@@ -7,7 +7,7 @@
   - [Eclipse](Installation-(Eclipse))
   - [NetBeans](Installation-(NetBeans))
 - **[Zend PHP to JPHP](Migration-Guide)**
-  - [Compatibility list]
+  - [[Zend compatibility list]]
     - [[PHP bcmath]]
     - [[PHP calendar]]
     - [[PHP Core]]
