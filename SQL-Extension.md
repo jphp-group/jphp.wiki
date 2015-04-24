@@ -1,5 +1,6 @@
-- API: [http://jphp-docs.readthedocs.org/en/latest/api_en/php/sql/](http://jphp-docs.readthedocs.org/en/latest/api_en/php/sql/)
 - Since: **0.6.6**
+- Dependency: `org.develnext:jphp-sql-ext`
+- API: [http://jphp-docs.readthedocs.org/en/latest/api_en/php/sql/](http://jphp-docs.readthedocs.org/en/latest/api_en/php/sql/)
 
 To use sql extension, you should add `jphp-sql-ext` maven dependency (in `build.gradle`) and add JDBC driver dependency for your database product (SQLite, MySQL, PostgreSQL, etc).
 
