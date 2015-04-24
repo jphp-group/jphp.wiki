@@ -1,4 +1,5 @@
 - Since: **0.6.7**
+- Dependency: 'org.develnext:jphp-webserver-ext'
 
 There is an jphp extension to develop web servers (http and https). 
 
