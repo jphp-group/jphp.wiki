@@ -20,7 +20,6 @@
     - [[PHP hash]]
     - [[PHP iconv]]
     - [[PHP json]]
-    - [[PHP ldap]]
     - [[PHP libxml]]
     - [[PHP mcrypt]]
     - [[PHP odbc]]
