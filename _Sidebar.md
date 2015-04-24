@@ -6,6 +6,19 @@
   - [IntelliJ IDEA](Installation-(IntelliJ-IDEA))
   - [Eclipse](Installation-(Eclipse))
   - [NetBeans](Installation-(NetBeans))
+- **[Extensions](Extensions)**
+  - [Standard Extensions](Standard-Extensions)
+    - [Core](Core-Extension)
+    - [XML](XML-Extension)
+    - [LibGDX](GDX-Extension)
+    - [Jsoup](Jsoup-Extension)
+    - [JSON](JSON-Extension)
+    - [Mail](Mail-Extension)
+    - [SQL](SQL-Extension)
+    - [Zend](Zend-Extension)
+    - [Web Server](Web-Server)
+  - [For Contributors](For-Contributors)
+  - [Create Extension](Create-extension)
 - **[Zend PHP to JPHP](Migration-Guide)**
   - **Support is planned**
   - [[PHP bcmath]]
@@ -40,17 +53,4 @@
   - [[PHP xmlwriter]]
   - [[PHP zip]]
   - [[PHP zlib]]
-- **[Extensions](Extensions)**
-  - [Standard Extensions](Standard-Extensions)
-    - [Core](Core-Extension)
-    - [XML](XML-Extension)
-    - [LibGDX](GDX-Extension)
-    - [Jsoup](Jsoup-Extension)
-    - [JSON](JSON-Extension)
-    - [Mail](Mail-Extension)
-    - [SQL](SQL-Extension)
-    - [Zend](Zend-Extension)
-    - [Web Server](Web-Server)
-  - [For Contributors](For-Contributors)
-  - [Create Extension](Create-extension)
 - **[Roadmap](Roadmap)**
