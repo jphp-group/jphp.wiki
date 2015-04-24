@@ -15,7 +15,6 @@
     - [[PHP date]]
     - [[PHP dom]]
     - [[PHP ereg]]
-    - [[PHP exif]]
     - [[PHP filter]]
     - [[PHP ftp]]
     - [[PHP gmp]]
