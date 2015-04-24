@@ -2,9 +2,9 @@ Standard Library (Core) contains:
 
 **Basic functions and methods**:
 
-1. String static methods in the `php\lib\str` class.
-2. Methods for arrays, iterators in the `php\lib\items` class.
-3. Utils methods in the `php\lib\char`, `php\lib\bin`, `php\lib\num` classes. 
+1. String static methods in the `php\lib\String` class.
+2. Methods for arrays, iterators in the `php\lib\Items` class.
+3. Utils methods in the `php\lib\char`, `php\lib\Binary`, `php\lib\Number` classes. 
 
 **Functionality for lazy manipulation of iterables:** 
 
