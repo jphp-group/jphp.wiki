@@ -1,0 +1,17 @@
+PHP 5.6: iconv extension
+-----------------
+
+### Functions
+
+| Function name | JPHP | Extension |
+| ------------: | :--: | :-------- |
+| ~~*iconv*~~ | - | - | 
+| ~~*iconv_get_encoding*~~ | - | - | 
+| ~~*iconv_mime_decode*~~ | - | - | 
+| ~~*iconv_mime_decode_headers*~~ | - | - | 
+| ~~*iconv_mime_encode*~~ | - | - | 
+| ~~*iconv_set_encoding*~~ | - | - | 
+| ~~*iconv_strlen*~~ | - | - | 
+| ~~*iconv_strpos*~~ | - | - | 
+| ~~*iconv_strrpos*~~ | - | - | 
+| ~~*iconv_substr*~~ | - | - | 
