@@ -1,0 +1,18 @@
+PHP 5.6: libxml extension
+-----------------
+
+### Functions
+
+| Function name | JPHP | Extension |
+| ------------: | :--: | :-------- |
+| ~~*libxml_clear_errors*~~ | - | - | 
+| ~~*libxml_disable_entity_loader*~~ | - | - | 
+| ~~*libxml_get_errors*~~ | - | - | 
+| ~~*libxml_get_last_error*~~ | - | - | 
+| ~~*libxml_set_external_entity_loader*~~ | - | - | 
+| ~~*libxml_set_streams_context*~~ | - | - | 
+| ~~*libxml_use_internal_errors*~~ | - | - | 
+
+### Class LibXMLError
+
+#### Unavailable 
