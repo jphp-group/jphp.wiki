@@ -20,7 +20,7 @@
   - [For Contributors](For-Contributors)
   - [Create Extension](Create-extension)
 - **[Zend PHP to JPHP](Migration-Guide)**
-  - [[Zend engine compatibility list]]
+  - [[Language compatibility list]]
     - [[PHP Operators]]
     - [[PHP Types]]
     - [[PHP Structures]]
