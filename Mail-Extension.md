@@ -1,5 +1,6 @@
-- API: [http://jphp-docs.readthedocs.org/en/latest/api_en/php/mail/](http://jphp-docs.readthedocs.org/en/latest/api_en/php/mail/)
 - Since: **0.6.3**
+- Dependency: `org.develnext:jphp-mail-ext`
+- API: [http://jphp-docs.readthedocs.org/en/latest/api_en/php/mail/](http://jphp-docs.readthedocs.org/en/latest/api_en/php/mail/)
 
 A simple extension for sending mail via an smtp server.
 
