@@ -2,7 +2,7 @@
 - Dependency: `org.develnext:jphp-xml-ext`
 - API: [http://jphp-docs.readthedocs.org/en/latest/api_en/php/xml/](http://jphp-docs.readthedocs.org/en/latest/api_en/php/xml/)
 
-JPHP XML Library is an easy-to-user library for XML parsing and generation.
+JPHP XML Library is an easy-to-use library for XML parsing and generation.
 
 #### Usage
 
