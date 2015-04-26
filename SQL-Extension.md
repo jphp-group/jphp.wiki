@@ -51,7 +51,12 @@ $conn->query('create table person (id integer, name string)')->update();
 $conn->query("insert into person values(?, ?)", [1, 'leo'])->update();
 $conn->query("insert into person values(?, ?)", [2, 'yui'])->update();
 
-// We have used Flow class from JPHP standard library to lazy iterate on the results.
+// simple usage
+foreach ($conn->query('select * from person') as $item) {
+    var_dump($item->toArray());
+}
+
+// .. or We have used Flow class from JPHP standard library to lazy iterate on the results.
 $array = Flow::of($conn->query('select * from person'))
     ->map(function (SqlResult $result) { return $result->toArray(); })
     ->toArray();
