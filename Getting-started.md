@@ -11,9 +11,8 @@ This is a simple way to try JPHP.
 build.gradle
 src/
    JPHP-INF/
-      launcher.conf
       .bootstrap.php
-   MyFirstClass.php
+      launcher.conf
 ```
 
 **Change the gradle build file - `build.gradle`**:
@@ -55,7 +54,7 @@ mainClassName = 'php.runtime.launcher.Launcher'
 gradle run
 ```
 
-By default Launcher uses a special class loader to load your classes from the src directory. 
+By default Launcher uses a special class loader to load your classes from the src directory, you still can use namespaces, for example - `my\pack\AnyClass` will be loaded from the `src/my/pack/AnyClass.php` file automatically. 
 
 ### What about class loading?
 
