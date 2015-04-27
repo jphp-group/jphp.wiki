@@ -54,8 +54,10 @@ mainClassName = 'php.runtime.launcher.Launcher'
 gradle run
 ```
 
-By default Launcher uses a special class loader to load your classes from the src directory, you still can use namespaces, for example - `my\pack\AnyClass` will be loaded from the `src/my/pack/AnyClass.php` file automatically. 
-
 ### What about class loading?
 
-The launcher uses an internal class loader to load your classes, it tries to find and load classes in classpath (resources).
+By default Launcher uses a special class loader to load your classes from the src directory, you still can use namespaces, for example - `my\pack\AnyClass` will be loaded from the `src/my/pack/AnyClass.php` file automatically. You still can register your class loader via `spl_register_autoload` in `src/JPHP-INF/.bootstrap.php` and disable the default class autoloader via the `env.classLoader` option in `launcher.conf`:
+
+```ini
+env.classLoader = 
+```
