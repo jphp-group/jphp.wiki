@@ -61,3 +61,9 @@ By default Launcher uses a special class loader to load your classes from the sr
 ```ini
 env.classLoader = 
 ```
+
+If you want to require or include scripts from resources (classpath), you should use the `res://` protocol:
+
+```php
+include 'res://Bootstrap.php'; // include src/Bootstrap.php
+```
