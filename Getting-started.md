@@ -67,3 +67,11 @@ If you want to require or include scripts from resources (classpath), you should
 ```php
 include 'res://Bootstrap.php'; // include src/Bootstrap.php
 ```
+
+Why you cannot include `src/Bootstrap.php` or `Bootstrap.php`? You should load your sources from class path directories because when you want to create a jar file of your project with php sources - you can it. The result jar file will contain the all sources inside. How to create a distributive of your project? It's simple:
+
+```
+gradle distZip
+```
+
+The result will be in the `build/` directory.
