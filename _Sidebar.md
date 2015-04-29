@@ -7,6 +7,10 @@
   - [Eclipse](Installation-(Eclipse))
   - [NetBeans](Installation-(NetBeans))
 - **[Migration Guide](Migration-Guide)**
+  - [[Strings]]
+  - [[Arrays]]
+  - [[Files and Streams]]
+  - [[Math]]
 - **[Extensions](Extensions)**
   - [Standard Extensions](Standard-Extensions)
     - [Core](Core-Extension)
