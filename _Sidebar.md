@@ -6,6 +6,7 @@
   - [IntelliJ IDEA](Installation-(IntelliJ-IDEA))
   - [Eclipse](Installation-(Eclipse))
   - [NetBeans](Installation-(NetBeans))
+- **[Migration Guide](Migration-Guide)**
 - **[Extensions](Extensions)**
   - [Standard Extensions](Standard-Extensions)
     - [Core](Core-Extension)
@@ -19,6 +20,5 @@
     - [Web Server](Web-Server)
   - [For Contributors](For-Contributors)
   - [Create Extension](Create-extension)
-- **[Zend PHP to JPHP](Migration-Guide)**
 - [[Zend API compatibility list]]
 - **[Roadmap](Roadmap)**
