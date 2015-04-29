@@ -39,6 +39,29 @@ $str = file_get_contents('path/to/tile');
 - `file_exists` -> `Stream::exists`, works with not only files or use `php\io\File::exists` for files only
 - `fopen, fclose, fwrite, fread, fseek, etc.` -> `Stream` classes
 
+---
+
+The Stream class is an abstract class which has a few util methods and children classes:
+
+- `php\io\FileStream` - for files, `file://` protocol
+- `php\io\ResourceStream` - for resources (classpath), `res://` protocol
+- `php\io\MemoryStream` - for memory streams, `php://memory`
+- `php\io\MiscStream` - `php://` protocols like in Zend PHP
+- `php\net\NetStream` - for http and ftp streams, `http://`, `https://` and `ftp://` protocols
+
+**How to include a stream?**
+
+Yes, it's supported by default, you can do like in the next example:
+
+```php
+include "res://MyClass.php";
+include "file://...."; 
+
+// you cannot use external resources as http, ftp
+// it will not work
+include "http://...";
+```
+
 ### Files and Directories
 
 To work with files and directories in JPHP, you can use the [`php\io\File`]() class:
