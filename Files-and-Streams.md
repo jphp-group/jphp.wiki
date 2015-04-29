@@ -69,3 +69,4 @@ $file->isDirectory(); // instead of is_dir
 - `move` -> `File::renameTo`
 - `glob` -> `File::find`, `File::findFiles`
 - `tmpfile` -> `File::createTemp`
+- `chmod` -> `File::setExecutable`, `File::setWritable`, `File::setReadable`
