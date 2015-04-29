@@ -11,6 +11,7 @@
   - [[Strings]]
   - [[Arrays and Iterators]]
   - [[Files and Streams]]
+  - [[Json]]
 - **[Extensions](Extensions)**
   - [Standard Extensions](Standard-Extensions)
     - [Core](Core-Extension)
