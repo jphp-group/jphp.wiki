@@ -1,5 +1,8 @@
 Zend PHP has a few functions for working with files (or streams), these are named like in the C language: `fopen`, `fclose`, `fwrite`, etc. JPHP does not implement this functions. You should use an alternative approach in JPHP - `php\io\Stream` class and its chlidren.
 
+
+### Streams
+
 ```php
 use php\io\Stream;
 
