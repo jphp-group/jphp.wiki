@@ -11,6 +11,7 @@
   - [[Strings]]
   - [[Arrays and Iterators]]
   - [[Files and Streams]]
+  - [[Regex - PRCE]]
   - [[JSON]]
   - [[XML]]
   - [[Apache + mod_php]]
