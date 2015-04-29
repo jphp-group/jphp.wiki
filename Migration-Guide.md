@@ -20,7 +20,7 @@ The all classes of the std library have a namespace that starts with `php\`:
 - `php\concurrent` - classes for multithreading
 - `php\xml` - for writing and reading xml
 
-Our migration guide helps you to use alternative classes and functions from JPHP Standard Library.  
+Our migration guide helps you use alternative classes and functions from JPHP Standard Library.  
 
   - [[Math]]
   - [[Strings]]
