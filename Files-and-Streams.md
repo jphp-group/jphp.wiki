@@ -20,5 +20,18 @@ try {
 $fp = fopen('path/to/file', 'r');
 $str = fread($fp, 10);
 fclose($fp);
+```
+
+You still can use util class methos of Stream:
 
 ```
+$str = Stream::getContents('path/to/file');
+
+// instead of
+$str = file_get_contents('path/to/tile');
+```
+
+- `file_get_contents` -> `Stream::getContents`
+- `file_put_contents` -> `Stream::putContents`
+- `file_exists` -> `Stream::exists`, works with not only files or use `php\io\File::exists` for files only
+- `fopen, fclose, fwrite, fread, fseek, etc.` -> `Stream` classes
