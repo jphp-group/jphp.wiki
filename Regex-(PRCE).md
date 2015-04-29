@@ -14,7 +14,7 @@ if (preg_match('/^[a-z]+$/i', $str) { }
 ```
 
 **preg_match_all**
-You can replace `preg_match_all` to the `Regex` iterations.
+- You can replace `preg_match_all` to the `Regex` iterations.
 
 ```php
 $regex = Regex::of('([0-9]+)');
@@ -25,7 +25,7 @@ foreach ($regex->with('a 12 b 34 c 384') as $number) {
 ```
 
 **preg_replace**
-To replace via regex, you can use `Regex::replace` and `Regex::replaceFirst` methods.
+- To replace via regex, you can use `Regex::replace` and `Regex::replaceFirst` methods.
 
 ```php
 $regex = Regex::of('([0-9]+)');
@@ -34,7 +34,7 @@ $string = $regex->with('a 12 b 34 c 384')->replace('NUM'); // result will be "a 
 ```
 
 **preg_replace_callback**
-Use `Regex::replaceWithCallback` and `Regex::group`.
+- Use `Regex::replaceWithCallback` and `Regex::group`.
 
 ```php
 $regex = Regex::of('([0-9]+)');
@@ -46,4 +46,4 @@ $string = $regex->with('a 12 b 32 c 384')->replaceWithCallback(function(Regex $s
 ```
 
 **preg_quote**
-Use `Regex::quote` or `Regex::quoteReplacement` for `replaceWithCallback`.
+- Use `Regex::quote` or `Regex::quoteReplacement` for `replaceWithCallback`.
