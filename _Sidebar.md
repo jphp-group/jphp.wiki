@@ -8,7 +8,7 @@
   - [NetBeans](Installation-(NetBeans))
 - **[Migration Guide](Migration-Guide)**
   - [[Strings]]
-  - [[Arrays]]
+  - [[Arrays and Iterators]]
   - [[Files and Streams]]
   - [[Math]]
 - **[Extensions](Extensions)**
