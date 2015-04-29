@@ -1,4 +1,4 @@
-JPHP has two useful class for working with arrays and iterators. The our way is universal methods that can work with arrays and iterators.
+JPHP has two useful classes for working with arrays and iterators. The our way is universal methods that can work with arrays and iterators.
 
 - `php\lib\Items` - an util class with static methods
 - `php\util\Flow` - flows are used for the lazy array/iterator operations, to save the RAM memory.
