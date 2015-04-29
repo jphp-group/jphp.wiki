@@ -2,7 +2,7 @@ JPHP has the zend legacy extension, but you may have problems when you work with
 
 ### String Functions
 
-The JPHP has own util class for working with strings `php\lib\String`, for example:
+The JPHP has own util class for working with strings [`php\lib\String`](http://jphp-docs.readthedocs.org/en/latest/api_en/php/lib/String/), for example:
 
 ```php
 use php\lib\String;
