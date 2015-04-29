@@ -4,3 +4,9 @@ JPHP has the zend legacy extension, but you will have problems when you will wor
 
 > Replacing the ugly runtime library of Zend PHP with a better runtime library.
 
+Our migration guide helps you to use alternative classes and functions from JPHP Standard Library.  
+
+  - [[Math]]
+  - [[Strings]]
+  - [[Arrays and Iterators]]
+  - [[Files and Streams]]
