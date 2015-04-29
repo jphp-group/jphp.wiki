@@ -20,7 +20,7 @@ $keys = Items::keys($array);
 
 $keys = array_keys($array);
 ```
-- `sizeof, count` -> `Items::count`, support iterators
+- `sizeof, count` -> `Items::count`, supports iterators
 - `iterator_to_array, array_values` -> `Items::toArray`
 - `???` -> `Items::toList`, `Items::toList([1, 2], 3, 4, [5]) -> [1, 2, 3, 4, 5]`
 - `???` -> `Items::flatten`
