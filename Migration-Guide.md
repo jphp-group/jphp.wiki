@@ -4,6 +4,10 @@ JPHP has the zend legacy extension, but you will have problems when you will wor
 
 > Replacing the ugly runtime library of Zend PHP with a better runtime library.
 
+### Standard Library of JPHP
+
+The all classes of the std library have a namespace that starts with `php\`
+
 Our migration guide helps you to use alternative classes and functions from JPHP Standard Library.  
 
   - [[Math]]
