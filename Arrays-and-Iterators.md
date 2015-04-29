@@ -33,7 +33,7 @@ $keys = array_keys($array);
 
 ### Flow class
 
-> Supports not only arrays, also iterators and traversable. Also, Flow implements Iterator.
+> Supports not only arrays, also iterators and traversable. Flow implements Iterator.
 
 - `array_map` -> `Flow::of($array)->map()`
 - `array_filter` -> `Flow::of($array)->find()`, `Flow::of($array)->findOne()`
