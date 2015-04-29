@@ -2,7 +2,7 @@ As you know, Zend PHP has the PRCE extension for working with regular expression
 
 ---
 
-Use the [`php\util\Regex`](http://jphp-docs.readthedocs.org/en/latest/api_en/php/util/Regex/) class to replace the PRCE functions.
+Use the [`php\util\Regex`](http://jphp-docs.readthedocs.org/en/latest/api_en/php/util/Regex/) class to replace the PRCE functions. It's an immutable class.
 
 ```php
 use php\util\Regex;
