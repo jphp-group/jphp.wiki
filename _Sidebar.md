@@ -13,6 +13,7 @@
   - [[Files and Streams]]
   - [[JSON]]
   - [[XML]]
+  - [[Apache + mod_php]]
 - **[Extensions](Extensions)**
   - [Standard Extensions](Standard-Extensions)
     - [Core](Core-Extension)
