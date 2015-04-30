@@ -12,8 +12,10 @@
   - [[Arrays and Iterators]]
   - [[Files and Streams]]
   - [[Regex (PRCE)]]
+  - [[Date and Time]]
   - [[JSON]]
   - [[XML]]
+  - [[MySQL, PDO]]
   - [[Apache + mod_php]]
 - **[Extensions](Extensions)**
   - [Standard Extensions](Standard-Extensions)
