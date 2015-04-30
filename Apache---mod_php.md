@@ -4,7 +4,7 @@ WebServer is an embedded server which implemented with [Tomcat](http://tomcat.ap
 
 ### WebServer
 
-If you know how to implement an http server
+The next example will be more clear if you know how to implement an http server in node.js:
 
 ```php
 use php\webserver\WebServer;
