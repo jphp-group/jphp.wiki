@@ -26,3 +26,7 @@ Our migration guide helps you use alternative classes and functions from JPHP St
   - [[Strings]]
   - [[Arrays and Iterators]]
   - [[Files and Streams]]
+  - [[Regex (PRCE)]]
+  - [[JSON]]
+  - [[XML]]
+  - [[Apache + mod_php]]
