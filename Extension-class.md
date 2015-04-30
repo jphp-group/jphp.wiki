@@ -50,7 +50,10 @@ public class MyExtension extends Extension {
     @Override
     public void onRegister(CompileScope scope) {
         /**
-         * Register php.runtime.lang.BaseObject class or php.runtime.lang.IObject interface
+         * Register:
+         *    class php.runtime.lang.BaseObject 
+         *      or
+         *    interface php.runtime.lang.IObject 
          */
         this.registerClass(scope, SomeClass.class);
 
