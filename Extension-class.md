@@ -84,6 +84,5 @@ public class MyExtension extends Extension {
 ```
 
 More examples:
-https://github.com/jphp-compiler/jphp/blob/master/jphp-webserver-ext/src/main/java/org/develnext/jphp/ext/webserver/WebServerExtension.java
-
-https://github.com/jphp-compiler/jphp/blob/master/jphp-sql-ext/src/main/java/org/develnext/jphp/ext/sql/SqlExtension.java
+1) [WebServer Extension](https://github.com/jphp-compiler/jphp/blob/master/jphp-webserver-ext/src/main/java/org/develnext/jphp/ext/webserver/WebServerExtension.java)
+2) [Sql Extension](https://github.com/jphp-compiler/jphp/blob/master/jphp-sql-ext/src/main/java/org/develnext/jphp/ext/sql/SqlExtension.java)
