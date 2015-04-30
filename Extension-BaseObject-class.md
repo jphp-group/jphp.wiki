@@ -1,3 +1,8 @@
+- [Create class](https://github.com/jphp-compiler/jphp/wiki/Extension-BaseObject-class#default-class-structure)
+- [Add methods](https://github.com/jphp-compiler/jphp/wiki/Extension-BaseObject-class#add-methods)
+- [Add properties](https://github.com/jphp-compiler/jphp/wiki/Extension-BaseObject-class#properties-fields)
+- [Add constants](https://github.com/jphp-compiler/jphp/wiki/Extension-BaseObject-class#constants)
+
 #### Default class structure:
 
 ```java
