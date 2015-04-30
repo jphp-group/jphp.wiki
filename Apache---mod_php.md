@@ -1,4 +1,4 @@
-Apache + mod_php is a traditional way to use php on the web. You can use the [`php\webserver\WebServer`](http://jphp-docs.readthedocs.org/en/latest/api_en/php/webserver/WebServer/) class if you want to develop a web application with JPHP, you do not need to use Apache, Ngnix or something else to implement a web app with JPHP.
+Apache + mod_php is a traditional way to use php on the web. You can use the [`php\webserver\WebServer`](http://jphp-docs.readthedocs.org/en/latest/api_en/php/webserver/WebServer/) class from the `jphp-webserver-ext` extension if you want to develop a web application with JPHP, you do not need to use Apache, Ngnix or something else to implement a web app with JPHP.
 
 WebServer is an embedded server which implemented with [Tomcat](http://tomcat.apache.org/), [Jetty](http://eclipse.org/jetty/) and [Spring Boot](http://projects.spring.io/spring-boot/). We will consider how to use the webserver classes to run your web app implemented with pure PHP.
 
