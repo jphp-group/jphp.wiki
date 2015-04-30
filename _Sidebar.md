@@ -30,7 +30,7 @@
     - [Web Server](Web-Server)
   - [For Contributors](For-Contributors)
   - [Create Extension](Create-extension)
-    - [Extension information class](Extension-class)
+    - [Extension info class](Extension-class)
     - [BaseObject class](Extension-BaseObject-class)
     - [Wrapper class](Extension-Wrapper-class)
 - [[Zend API compatibility list]]
