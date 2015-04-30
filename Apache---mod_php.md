@@ -8,6 +8,8 @@ The next example will be more clear if you know how to implement an http server 
 
 ```php
 use php\webserver\WebServer;
+use php\webserver\WebRequest;
+use php\webserver\WebResponse;
 
 $server = new WebServer();
 $server->setPort(8080); // http port, localhost:8080
