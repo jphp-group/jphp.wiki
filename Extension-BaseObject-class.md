@@ -1,7 +1,7 @@
 #### Default class structure:
 
 ```java
-package om.jphp.mysuperext;
+package org.jphp.mysuperext;
 
 import static php.runtime.annotation.Reflection.*;
 import php.runtime.env.Environment;
