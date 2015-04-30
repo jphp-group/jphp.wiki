@@ -1,4 +1,5 @@
-Extension class example:
+#### Extension class example:
+
 ```java
 package com.jphp.mysuperext;
 
@@ -83,6 +84,7 @@ public class MyExtension extends Extension {
 }
 ```
 
-More examples:
-1) [WebServer Extension](https://github.com/jphp-compiler/jphp/blob/master/jphp-webserver-ext/src/main/java/org/develnext/jphp/ext/webserver/WebServerExtension.java)
-2) [Sql Extension](https://github.com/jphp-compiler/jphp/blob/master/jphp-sql-ext/src/main/java/org/develnext/jphp/ext/sql/SqlExtension.java)
+#### More examples:
+
+- [WebServer Extension](https://github.com/jphp-compiler/jphp/blob/master/jphp-webserver-ext/src/main/java/org/develnext/jphp/ext/webserver/WebServerExtension.java)
+- [Sql Extension](https://github.com/jphp-compiler/jphp/blob/master/jphp-sql-ext/src/main/java/org/develnext/jphp/ext/sql/SqlExtension.java)
