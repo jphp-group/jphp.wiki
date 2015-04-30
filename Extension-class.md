@@ -1,7 +1,7 @@
 #### Extension class example:
 
 ```java
-package com.jphp.mysuperext;
+package org.jphp.mysuperext;
 
 import php.runtime.env.CompileScope;
 import php.runtime.ext.support.Extension;
