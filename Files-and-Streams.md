@@ -41,7 +41,7 @@ $str = file_get_contents('path/to/tile');
 
 ---
 
-The Stream class is an abstract class which has a few util methods and children classes:
+The Stream class is an abstract class which has a few util methods and child classes:
 
 - `php\io\FileStream` - for files, `file://` protocol
 - `php\io\ResourceStream` - for resources (classpath), `res://` protocol
