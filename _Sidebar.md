@@ -1,37 +1,37 @@
 - **[Home](Home)**
- - [Features](Features)
+   - [Features](Features)
 - **[Installation](Installation)**
- - [Getting started](Getting-started)
- - [Creating JAR](Creating-JAR)
- - [IntelliJ IDEA](Installation-IntelliJ-IDEA)
- - [Eclipse](Installation-Eclipse)
- - [NetBeans](Installation-NetBeans)
+   - [Getting started](Getting-started)
+   - [Creating JAR](Creating-JAR)
+   - [IntelliJ IDEA](Installation-IntelliJ-IDEA)
+   - [Eclipse](Installation-Eclipse)
+   - [NetBeans](Installation-NetBeans)
 - **[Migration Guide](Migration-Guide)**
- - [[Math]]
- - [[Strings]]
- - [[Arrays and Iterators]]
- - [[Files and Streams]]
- - [[Regex (PRCE)]]
- - [[Date and Time]]
- - [[JSON]]
- - [[XML]]
- - [[MySQL, PDO]]
- - [[Apache + mod_php]]
+   - [[Math]]
+   - [[Strings]]
+   - [[Arrays and Iterators]]
+   - [[Files and Streams]]
+   - [[Regex (PRCE)]]
+   - [[Date and Time]]
+   - [[JSON]]
+   - [[XML]]
+   - [[MySQL, PDO]]
+   - [[Apache + mod_php]]
 - **[Extensions](Extensions)**
- - [Standard Extensions](Standard-Extensions)
-  - [Core](Core-Extension)
-  - [XML](XML-Extension)
-  - [LibGDX](GDX-Extension)
-  - [Jsoup](Jsoup-Extension)
-  - [JSON](JSON-Extension)
-  - [Mail](Mail-Extension)
-  - [SQL](SQL-Extension)
-  - [Zend](Zend-Extension)
-  - [Web Server](Web-Server)
- - [For Contributors](For-Contributors)
+  - [Standard Extensions](Standard-Extensions)
+    - [Core](Core-Extension)
+    - [XML](XML-Extension)
+    - [LibGDX](GDX-Extension)
+    - [Jsoup](Jsoup-Extension)
+    - [JSON](JSON-Extension)
+    - [Mail](Mail-Extension)
+    - [SQL](SQL-Extension)
+    - [Zend](Zend-Extension)
+    - [Web Server](Web-Server)
+  - [For Contributors](For-Contributors)
   - [Create Extension](Create-extension)
-   - [Extension info class](Extension-class)
-   - [BaseObject class](Extension-BaseObject-class)
-   - [Wrapper class](Extension-Wrapper-class)
+    - [Extension info class](Extension-class)
+    - [BaseObject class](Extension-BaseObject-class)
+    - [Wrapper class](Extension-Wrapper-class)
 - [[Zend API compatibility list]]
 - **[Roadmap](Roadmap)**
