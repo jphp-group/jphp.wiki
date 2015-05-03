@@ -1,12 +1,10 @@
-- **[Home](Home)**
-    - [Features](Features)
-- **[Installation](Installation)**
+- [Installation](Installation)
     - [Getting started](Getting-started)
     - [Creating JAR](Creating-JAR)
     - [IntelliJ IDEA](Installation-IntelliJ-IDEA)
     - [Eclipse](Installation-Eclipse)
     - [NetBeans](Installation-NetBeans)
-- **[Migration Guide](Migration-Guide)**
+- [Migration Guide](Migration-Guide)
     - [[Math]]
     - [[Strings]]
     - [[Arrays and Iterators]]
@@ -17,8 +15,7 @@
     - [[XML]]
     - [[MySQL, PDO]]
     - [[Apache + mod_php]]
-- **[Extensions](Extensions)**
-  - [Standard Extensions](Standard-Extensions)
+- [Extensions](Extensions)
     - [Core](Core-Extension)
     - [XML](XML-Extension)
     - [LibGDX](GDX-Extension)
@@ -28,10 +25,10 @@
     - [SQL](SQL-Extension)
     - [Zend](Zend-Extension)
     - [Web Server](Web-Server)
-  - [For Contributors](For-Contributors)
-  - [Create Extension](Create-extension)
-    - [Extension info class](Extension-class)
-    - [BaseObject class](Extension-BaseObject-class)
-    - [Wrapper class](Extension-Wrapper-class)
-- [[Zend API compatibility list]]
-- **[Roadmap](Roadmap)**
+    - [For Contributors](For-Contributors)
+    - [Create Extension](Create-extension)
+        - [Extension info class](Extension-class)
+        - [BaseObject class](Extension-BaseObject-class)
+        - [Wrapper class](Extension-Wrapper-class)
+- [[Zend API compatibility]]
+- [Roadmap](Roadmap)
