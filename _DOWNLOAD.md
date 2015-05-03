@@ -8,8 +8,7 @@ You do not need download something to try JPHP!
 
 ---
 
-For Java programmers
-====================
+### For Java programmers
 
 If you want to use JPHP in your applications written with Java, you can include it via Maven:
 
