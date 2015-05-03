@@ -1,22 +1,22 @@
 - **[Home](Home)**
--- [Features](Features)
+    - [Features](Features)
 - **[Installation](Installation)**
--- [Getting started](Getting-started)
--- [Creating JAR](Creating-JAR)
--- [IntelliJ IDEA](Installation-IntelliJ-IDEA)
--- [Eclipse](Installation-Eclipse)
--- [NetBeans](Installation-NetBeans)
+    - [Getting started](Getting-started)
+    - [Creating JAR](Creating-JAR)
+    - [IntelliJ IDEA](Installation-IntelliJ-IDEA)
+    - [Eclipse](Installation-Eclipse)
+    - [NetBeans](Installation-NetBeans)
 - **[Migration Guide](Migration-Guide)**
-   - [[Math]]
-   - [[Strings]]
-   - [[Arrays and Iterators]]
-   - [[Files and Streams]]
-   - [[Regex (PRCE)]]
-   - [[Date and Time]]
-   - [[JSON]]
-   - [[XML]]
-   - [[MySQL, PDO]]
-   - [[Apache + mod_php]]
+    - [[Math]]
+    - [[Strings]]
+    - [[Arrays and Iterators]]
+    - [[Files and Streams]]
+    - [[Regex (PRCE)]]
+    - [[Date and Time]]
+    - [[JSON]]
+    - [[XML]]
+    - [[MySQL, PDO]]
+    - [[Apache + mod_php]]
 - **[Extensions](Extensions)**
   - [Standard Extensions](Standard-Extensions)
     - [Core](Core-Extension)
