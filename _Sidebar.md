@@ -1,5 +1,5 @@
 - **[Home](Home)**
-   - [Features](Features)
+ - [Features](Features)
 - **[Installation](Installation)**
    - [Getting started](Getting-started)
    - [Creating JAR](Creating-JAR)
