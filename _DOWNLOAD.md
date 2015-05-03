@@ -4,4 +4,37 @@ You do not need download something to try JPHP!
 
 - Install JDK or JRE
 - Download Gradle, unzip and add the gradle bin path to the `PATH` variable
-- Write `build.gradle` as shown [[Getting Started]] and follow the instructions.
+- Write `build.gradle` as shown [here](/wiki/Getting-started) and follow the instructions.
+
+---
+
+For Java programmers
+====================
+
+If you want to use JPHP in your applications written with Java, you can include it via Maven:
+
+```xml
+<!-- Add the JCenter Repository -->
+<repository>
+   <id>central</id>
+   <name>bintray</name>
+   <url>http://jcenter.bintray.com</url>
+</repository>
+
+<dependency>
+   <groupId>org.develnext</groupId>
+   <artifactId>jphp-core</artifactId>
+   <version>0.6.9</version>
+</dependency>
+```
+
+JPHP has additional extensions for XML, GUI, etc. You can include it via changing `artifactId`:
+
+- `jphp-xml-ext` - XML
+- `jphp-swing-ext` - GUI, Swing
+- `jphp-json-ext` - JSON
+- `jphp-zend-ext` - zend functions and classes
+- `jphp-jsoup-ext` - jsoup wrapper for parsing sites
+- `jphp-mail-ext` - sending mail via smtp
+- `jphp-webserver-ext` - http web server based on jetty/tomcat and spring mvc
+- `jphp-sql-ext` - for SQL databases, like PDO, JDBC, etc.
