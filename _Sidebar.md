@@ -3,9 +3,9 @@
 - **[Installation](Installation)**
   - [Getting started](Getting-started)
   - [Creating JAR](Creating-JAR)
-  - [IntelliJ IDEA](Installation-(IntelliJ-IDEA))
-  - [Eclipse](Installation-(Eclipse))
-  - [NetBeans](Installation-(NetBeans))
+  - [IntelliJ IDEA](Installation-IntelliJ-IDEA)
+  - [Eclipse](Installation-Eclipse)
+  - [NetBeans](Installation-NetBeans)
 - **[Migration Guide](Migration-Guide)**
   - [[Math]]
   - [[Strings]]
