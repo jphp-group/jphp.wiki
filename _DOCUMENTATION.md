@@ -1,0 +1,2 @@
+- Wiki: [Here](/wiki/)
+- API Doc: [jphp-docs.readthedocs.org](http://jphp-docs.readthedocs.org/en/latest/)
