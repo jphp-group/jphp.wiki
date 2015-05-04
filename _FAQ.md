@@ -14,3 +14,8 @@
 > - It's one of goals project - replacing the ugly zend runtime library with a better runtime library.
 > - To implement this support, it's necessary to spend a lot of time and effort.
 > - Many php functions are too universal and complex to implement them.
+
+---
+
+### How to write a simple program like "Hello World" with JPHP?
+> It's easily. Read and follow the instructions from (Get Started)[Getting-started].
