@@ -8,6 +8,8 @@ You do not need to download something to try JPHP!
 
 ---
 
+[ ![Download](https://api.bintray.com/packages/dim-s/maven/jphp-compiler/images/download.svg) ](https://bintray.com/dim-s/maven/jphp-compiler/_latestVersion)
+
 ### For Java programmers
 
 If you want to use JPHP in your applications written with Java, you can include it via Maven:
