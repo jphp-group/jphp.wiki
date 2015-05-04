@@ -18,9 +18,9 @@
 ---
 
 ### How to write a simple program like "Hello World" with JPHP?
-> It's easily. Read and follow the instructions from [Get Started](Getting-started).
+> It's easily. Read and follow the instructions from [Get Started](/wiki/Getting-started).
 
 ---
 
 ### I want to use a function is not implemented in JPHP. What do i do?
-> JPHP has own elegant standard library with many classes and functions for all. There is a guide that helps you to migrate to jphp std library. Read [here](Migration-Guide).
+> JPHP has own elegant standard library with many classes and functions for all. There is a guide that helps you to migrate to jphp std library. Read [here](/wiki/Migration-Guide).
