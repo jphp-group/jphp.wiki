@@ -18,4 +18,4 @@
 ---
 
 ### How to write a simple program like "Hello World" with JPHP?
-> It's easily. Read and follow the instructions from (Get Started)[Getting-started].
+> It's easily. Read and follow the instructions from [Get Started](Getting-started).
