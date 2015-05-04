@@ -8,7 +8,7 @@ You do not need to download something to try JPHP!
 
 ---
 
-[ ![Download](https://api.bintray.com/packages/dim-s/maven/jphp-compiler/images/download.svg) ](https://bintray.com/dim-s/maven/jphp-compiler/_latestVersion)
+- Last version: [ ![Download](https://api.bintray.com/packages/dim-s/maven/jphp-compiler/images/download.svg) ](https://bintray.com/dim-s/maven/jphp-compiler/_latestVersion)
 
 ### For Java programmers
 
