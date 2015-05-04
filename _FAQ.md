@@ -8,7 +8,7 @@
 
 ---
 
-### JPHP doesn't support many functions and classes from original zend php. Why?
+### Why JPHP doesn't support many functions and classes from original zend php?
 > The main reasons are:
 > - Zend PHP classes and functions are poorly designed.
 > - It's one of goals project - replacing the ugly zend runtime library with a better runtime library.
