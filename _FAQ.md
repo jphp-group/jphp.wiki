@@ -7,4 +7,10 @@
 > Read the first q/a. JPHP is only a php language implementation with own runtime library.
 
 ---
- 
+
+### JPHP doesn't support many functions and classes from original zend php. Why?
+> The main reasons are:
+> - Zend PHP classes and functions are poorly designed.
+> - It's one of goals project - replacing the ugly zend runtime library with a better runtime library.
+> - To implement this support, it's necessary to spend a lot of time and effort.
+> - Many php functions are too universal and complex to implement them.
