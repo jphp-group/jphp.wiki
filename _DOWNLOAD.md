@@ -1,4 +1,4 @@
-You do not need download something to try JPHP!
+You do not need to download something to try JPHP!
 
 ---
 
