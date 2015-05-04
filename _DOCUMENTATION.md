@@ -1,2 +1,2 @@
 - Wiki: [Here](/wiki/)
-- API Doc: [jphp-docs.readthedocs.org](http://jphp-docs.readthedocs.org/en/latest/) [![Documentation Status](https://readthedocs.org/projects/jphp-docs/badge/?version=latest)](https://readthedocs.org/projects/jphp-docs/?badge=latest)
+- API: [![Documentation Status](https://readthedocs.org/projects/jphp-docs/badge/?version=latest)](https://readthedocs.org/projects/jphp-docs/?badge=latest)
