@@ -14,7 +14,7 @@
     - [[JSON]]
     - [[XML]]
     - [[MySQL, PDO]]
-    - [[Apache + mod_php]]
+    - [[Apache and mod_php]]
 - [Extensions](Extensions)
     - [Core](Core-Extension)
     - [XML](XML-Extension)
