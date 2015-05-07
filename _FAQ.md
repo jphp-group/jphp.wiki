@@ -22,7 +22,7 @@
 
 ---
 
-### I want to use a function is not implemented in JPHP. What do i do?
+### I want to use a function is not implemented in JPHP. What do I do?
 > JPHP has own elegant standard library with many classes and functions for all. There is a guide that helps you to migrate to the jphp std library. Read [here](/wiki/Migration-Guide).
 
 ---
