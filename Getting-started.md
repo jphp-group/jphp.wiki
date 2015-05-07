@@ -2,10 +2,9 @@
 
 This is a simple way to try JPHP.
 
-> Before we start, you need to download the [Gradle distributive](https://services.gradle.org/distributions/gradle-2.3-bin.zip)
-> and add the Gradle bin path to your PATH variable.
+> Before we start, you need to download and install the [Gradle distributive](https://services.gradle.org/distributions/gradle-2.3-bin.zip). Do not forget to add the gradle bin path to your PATH variable.
 
-**Create the next directories and files**:
+**1. Create the next directories and files**:
 
 ```
 build.gradle
@@ -15,7 +14,7 @@ src/
       launcher.conf
 ```
 
-**Change the gradle build file - `build.gradle`**:
+**2. Change the gradle build file - `build.gradle`**:
 
 ```
 apply plugin: 'application'
@@ -42,13 +41,13 @@ dependencies {
 mainClassName = 'php.runtime.launcher.Launcher'
 ```
 
-**In the `JPHP-INF/.bootstrap.php` write any php code**:
+**3. Write any php code in the `JPHP-INF/.bootstrap.php`**:
 
 ```php
 <?php echo "Hello World";
 ```
 
-**Use the command line to run your app**:
+**4. Use the command line to run your app**:
 
 ```
 gradle run
