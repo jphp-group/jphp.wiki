@@ -51,3 +51,13 @@ use php\time\TimeZone;
 
 var_dump(TimeZone::getAvailableIDs());
 ```
+
+### How to get a unix time of a Time object?
+
+Use the `Time::getTime()` method.
+
+```php
+use php\time\Time;
+
+$stamp = Time::now()->getTime();
+```
