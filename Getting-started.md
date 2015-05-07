@@ -36,6 +36,9 @@ dependencies {
     compile 'org.develnext:jphp-xml-ext:0.6+' // xml library
     compile 'org.develnext:jphp-gdx-ext:0.6+' // libgdx wrapper
     compile 'org.develnext:jphp-jsoup-ext:0.6+' // library for site parsing in jQuery style
+    compile 'org.develnext:jphp-mail-ext:0.6+' // for sending mail via smtp
+    compile 'org.develnext:jphp-webserver-ext:0.6+' // embedded http web server
+    compile 'org.develnext:jphp-sql-ext:0.6+' // for working with SQL databases, like PDO and JDBC
 }
 
 mainClassName = 'php.runtime.launcher.Launcher'
