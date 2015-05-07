@@ -37,6 +37,7 @@ dependencies {
     compile 'org.develnext:jphp-mail-ext:0.6+' // for sending mail via smtp
     compile 'org.develnext:jphp-webserver-ext:0.6+' // embedded http web server
     compile 'org.develnext:jphp-sql-ext:0.6+' // for working with SQL databases, like PDO and JDBC
+    compile 'org.develnext:jphp-swing-ext:0.6+' // GUI library based on Swing
 }
 
 mainClassName = 'php.runtime.launcher.Launcher'
