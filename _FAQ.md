@@ -11,7 +11,7 @@
 ### Why JPHP doesn't support many functions and classes from original zend php?
 > The main reasons are:
 > - Zend PHP classes and functions are poorly designed.
-> - It's one of goals project - replacing the ugly zend runtime library with a better runtime library.
+> - It's one of the project goals - replacing the ugly zend runtime library with a better runtime library.
 > - To implement this support, it's necessary to spend a lot of time and effort.
 > - Many php functions are too universal and complex to implement them.
 
@@ -23,4 +23,9 @@
 ---
 
 ### I want to use a function is not implemented in JPHP. What do i do?
-> JPHP has own elegant standard library with many classes and functions for all. There is a guide that helps you to migrate to jphp std library. Read [here](/wiki/Migration-Guide).
+> JPHP has own elegant standard library with many classes and functions for all. There is a guide that helps you to migrate to the jphp std library. Read [here](/wiki/Migration-Guide).
+
+---
+
+### How can I write an android application on JPHP?
+> JPHP has an extension that helps to write android apps, but it's not stable and in development. You can contact us if you want to test this feature. We do not recomend to use the feature on production at this time.
