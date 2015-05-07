@@ -39,3 +39,15 @@ JPHP has additional extensions for XML, GUI, etc. You can include it via changin
 - `jphp-mail-ext` - sending mail via smtp
 - `jphp-webserver-ext` - http web server based on jetty/tomcat and spring mvc
 - `jphp-sql-ext` - for SQL databases, like PDO, JDBC, etc.
+
+### Using with Gradle
+
+```groovy
+repositories {
+  jcenter();
+}
+
+dependencies {
+  compile 'org.develnext:jphp-core:0.6.+'
+}
+```
