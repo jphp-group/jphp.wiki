@@ -41,3 +41,13 @@ $time = Time::now($moscowTZ);
  // 01 Jan 2013, Moscow timezone
 $time = Time::of(['year' => 2013, 'month' => 1, 'day' => 1], $moscowTZ);
 ```
+
+### How to get the all timezones?
+
+> What use instead of `DateTimeZone::listIdentifiers` and `timezone_identifiers_list`?
+
+```php
+use php\time\TimeZone;
+
+var_dump(TimeZone::getAvailableIDs());
+```
