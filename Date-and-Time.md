@@ -13,9 +13,7 @@ There is a few classes to work with date, time and timezones:
 - `strtotime` -> `TimeFormat::parse`
 - `date` -> `TimeFormat::format`
 
-### Examples
-
-**How to format a date**
+### How to format a date?
 
 ```php
 use php\time\Time;
@@ -29,4 +27,17 @@ $tf = new TimeFormat('d-m-Y');
 echo $tf->format(Time::now());
 ```
 
+### How to get a date with timezone?
 
+```php
+use php\time\Time;
+use php\time\TimeZone;
+
+$moscowTZ = TimeZone::of('Europe/Moscow');
+
+$time = Time::now(TimeZone::UTC());
+$time = Time::now($moscowTZ);
+
+ // 01 Jan 2013, Moscow timezone
+$time = Time::of(['year' => 2013, 'month' => 1, 'day' => 1], $moscowTZ);
+```
