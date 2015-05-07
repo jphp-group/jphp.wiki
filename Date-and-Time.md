@@ -61,3 +61,18 @@ use php\time\Time;
 
 $stamp = Time::now()->getTime();
 ```
+
+### How to change year or month of a Time object?
+
+```php
+
+$now = Time::of(['year' => 2010, 'month' => 1, 'day' => 15]); // 2010-01-15
+
+$time = $now->replace(['month' => 5, 'year' => 2020]); // 2020-05-15
+
+// or add ...
+
+$time = $now->add(['year' => 5]); // 2015-01-15
+```
+
+You also can use `day`, `sec`, `min`, `hour`, `millis`.
