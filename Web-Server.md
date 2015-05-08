@@ -15,5 +15,5 @@ $server = new WebServer(function (WebRequest $request, WebResponse $response) {
     echo "Hello World!";
 });
 
-$server->run();
+$server->run(); // http://localhost:8080
 ```
