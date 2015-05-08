@@ -1,4 +1,4 @@
-As you know, Zend PHP has the PRCE extension for working with regular expressions, it includes the all `preg_* functions`. JPHP does not support these functions and PRCE for regexp. There is no an implementation of this written on Java. Usage of the PRCE native library is not a good approach for the JVM Stack so JPHP has own regex library that is based on Java regex library.
+As you know, Zend PHP has the PRCE extension for working with regular expressions, it includes the all `preg_* functions`. JPHP does not support these functions and PRCE for regexp. There is not an implementation of this written on Java. Usage of the PRCE native library is not a good approach for the JVM Stack so JPHP has own regex library that is based on Java regex library.
 
 ---
 
