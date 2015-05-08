@@ -1,7 +1,7 @@
 JPHP has two useful classes for working with arrays and iterators. Our way is universal methods that can work with arrays and iterators.
 
 - `php\lib\Items` - an util class with static methods
-- `php\util\Flow` - flows are used for the lazy array/iterator operations, to save the RAM memory.
+- `php\util\Flow` - flows are used for the lazy array/iterator operations to save the RAM memory.
 
 ### Array Functions
 
@@ -9,7 +9,7 @@ The JPHP has own util class for working with iterators and arrays [`php\lib\Item
 
 **Why Items?**
 
-We cannot use `Array` because the all methods working with not only arrays, `List` because it's a lexer keyword, `Arr` because it's an ugly reduction of the `Array` word, `Collection` - it's too long word. 
+We cannot use `Array` because the all methods work with not only arrays, `List` because it's a lexer keyword, `Arr` because it's an ugly reduction of the `Array` word, `Collection` - it's too long word. 
 
 ```php
 use php\lib\Items;
@@ -48,7 +48,7 @@ $keys = array_keys($array);
 - `array_values` -> `Flow::of(...)->toArray()`
 - `implode` -> `Flow::of(...)->toString()`
 
-Many methods of Flow return a new Flow instance so you can use fluent interface to lazy manipulate arrays and iterators, for instance:
+Many methods of Flow return a new Flow instance, so you can use fluent interface to lazy manipulate arrays and iterators, for instance:
 
 ```php
 
