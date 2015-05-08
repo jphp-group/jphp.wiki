@@ -20,12 +20,6 @@ $server->port = 8080; // http port, localhost:8080
 $server->isolated = true; // each request will be executed in an isolated environment
 $server->hotReload = true; // each request will be executed in an environment with the hot reload option
 
-// Add a route rule for static resources - css, js, images 
-$server->addStaticHandler([
-    'path'      => '/assets/**',
-    'location' => 'classpath:/assets/',
-    'gzip'       => true
-]);
 // finally run
 $server->run();
 ```
