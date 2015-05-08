@@ -11,19 +11,9 @@ use php\webserver\WebRequest;
 use php\webserver\WebResponse;
 use php\webserver\WebServer;
 
-$server = new WebServer();
-
-$server->setPort(8080);
-$server->setIsolated(true);
-$server->setHotReload(true);
-
-$server->setRoute(function (WebRequest $request, WebResponse $response) {
+$server = new WebServer(function (WebRequest $request, WebResponse $response) {
     echo "Hello World!";
 });
 
-$server->addStaticHandler([
-    'path' => '/assets/**',
-    'location' => 'classpath:/assets/'
-]);
 $server->run();
 ```
