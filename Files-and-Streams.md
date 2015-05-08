@@ -64,7 +64,7 @@ include "http://...";
 
 ### Files and Directories
 
-To work with files and directories in JPHP, you can use the [`php\io\File`]() class:
+To work with files and directories in JPHP you can use the [`php\io\File`]() class:
 
 ```php
 use php\io\File;
