@@ -11,11 +11,14 @@ use php\webserver\WebServer;
 use php\webserver\WebRequest;
 use php\webserver\WebResponse;
 
-$server = new WebServer();
-$server->setPort(8080); // http port, localhost:8080
+// set the route callback for http requests
+$server = new WebServer(function(WebRequest $request, WebResponse $response) {
+       echo "Hello World!";
+});
 
-$server->setIsolated(true); // each request will be executed in an isolated environment
-$server->setHotReload(true); // each request will be executed in an environment with the hot reload option
+$server->port = 8080; // http port, localhost:8080
+$server->isolated = true; // each request will be executed in an isolated environment
+$server->hotReload = true; // each request will be executed in an environment with the hot reload option
 
 // Add a route rule for static resources - css, js, images 
 $server->addStaticHandler([
@@ -23,12 +26,6 @@ $server->addStaticHandler([
     'location' => 'classpath:/assets/',
     'gzip'       => true
 ]);
-
-// set the route callback for http requests
-$server->setRoute(function(WebRequest $request, WebResponse $response) {
-       echo "Hello World!";
-});
-
 // finally run
 $server->run();
 ```
