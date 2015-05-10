@@ -1,3 +1,3 @@
-- Implement simple debugger based on XDebug [DBGP](http://xdebug.org/docs-dbgp.php)
+- Implement a simple debugger based on XDebug [DBGP](http://xdebug.org/docs-dbgp.php)
 - Integrate the pebble template engine (similar to Twig) 
 - Implement a graphic extension for image manipulation
