@@ -9,7 +9,7 @@
     - [[Strings]]
     - [[Arrays and Iterators]]
     - [[Files and Streams]]
-    - [[Regex (PRCE)]]
+    - [[Regex (PCRE)]]
     - [[Date and Time]]
     - [[JSON]]
     - [[XML]]
