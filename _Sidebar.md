@@ -2,8 +2,7 @@
     - [Getting started](Getting-started)
     - [Creating JAR](Creating-JAR)
     - [IntelliJ IDEA](Installation-IntelliJ-IDEA)
-    - [Eclipse](Installation-Eclipse)
-    - [NetBeans](Installation-NetBeans)
+    - [Debugging](Debugging)
 - [Migration Guide](Migration-Guide)
     - [[Math]]
     - [[Strings]]
