@@ -83,3 +83,40 @@ gradle distZip
 ```
 
 The result will be in the `build/` directory.
+
+### How to debug my app via XDebug?
+JPHP supports the xdebug protocol for debugging scripts. You need to change a litle bit of `build.gradle` to debug:
+
+```php
+ apply plugin: 'application'
+
+repositories {
+    jcenter()
+    mavenCentral()
+}
+
+sourceSets {
+    main.resources.srcDirs = ['src']
+}
+
+dependencies {
+    compile 'org.develnext:jphp-core:0.6+' // include jphp with runtime and compiler
+// .....
+    compile 'org.develnext:jphp-debugger:0.6+' // add debugger
+}
+
+// Add new lines:
+run {
+    mainClassName = 'php.runtime.launcher.Launcher'
+    jvmArgs += ["-Dfile.encoding=UTF-8"]
+}
+
+task debug(dependsOn: run.dependsOn) {
+    doFirst {
+        run.jvmArgs += ["-Djphp.debug=true"]
+        run.execute()
+    }
+}
+```
+
+After this, you can run your app via `gradle debug` to debug. You need to add a XDebug remote configuration in your IDE with parameters: `port = 9000, host: localhost, remote port = 0`.
