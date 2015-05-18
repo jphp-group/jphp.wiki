@@ -37,5 +37,5 @@ This class contains many useful methods:
 - `explode` -> `String::split`
 - `implode` -> `String::join`
 - `iconv` -> `String::encode`, `String::decode`
-- `???` -> `String::isLower`
-- `???` -> `String::isUpper`
+- `ctype_lower` -> `String::isLower`
+- `ctype_upper` -> `String::isUpper`
