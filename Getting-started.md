@@ -85,7 +85,7 @@ gradle distZip
 The result will be in the `build/` directory.
 
 ### How to debug my app via XDebug?
-JPHP supports the xdebug protocol for debugging scripts. You need to change a litle bit of `build.gradle` to debug:
+JPHP supports the xdebug protocol for debugging scripts. You need to change a little bit of `build.gradle` to debug:
 
 ```php
  apply plugin: 'application'
