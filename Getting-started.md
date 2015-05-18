@@ -2,7 +2,7 @@ This is a simple way to try JPHP.
 
 > Before we start, you need to download and install the [Gradle distributive](https://services.gradle.org/distributions/gradle-2.3-bin.zip). Do not forget to add the gradle bin path to your PATH variable.
 
-> If you have not enough experience, you can download the project from this tutorial [here](https://github.com/jphp-compiler/jphp/releases/download/Downloads/jphp-get-started.zip) and run it via your console: `./gradlew run`. Note: the first run takes a time.
+> If you have not enough experience, you can download the project from this tutorial [here](https://github.com/jphp-compiler/jphp/releases/download/Downloads/jphp-get-started.zip) and run it via your console: `./gradlew run`. Note: the first run takes a time. Also use the `gradlew` command instead of `gradle` to sample things from this tutorial.
 
 **1. Create the next directories and files**:
 
