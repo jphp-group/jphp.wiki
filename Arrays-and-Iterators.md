@@ -62,7 +62,7 @@ foreach ($collection as $key => $value) {
    var_dump($value);
 }
 
-// You can use a flow instance only one time as an generator
-// The next code will throws an exception
+// You can use a flow instance only one time as a generator
+// The next code will throw an exception
 foreach ($collection ... ) { }
 ```
