@@ -1,0 +1,1 @@
+To parse and format objects, arrays and primitives as JSON, you can use the [`php\format\JsonProcessor`](http://jphp-docs.readthedocs.org/en/latest/api_en/php/format/JsonProcessor/) class.
