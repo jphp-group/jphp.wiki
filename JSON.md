@@ -7,7 +7,7 @@ use php\format\JsonProcessor;
 
 $json = new JsonProcessor(JsonProcessor::DESERIALIZE_AS_ARRAYS);
 
-$result = $json->parse('{"x": 10, "y": 20}");
+$result = $json->parse('{"x": 10, "y": 20}');
 
 var_dump($result); // array [x => 10, y => 20]
 ```
