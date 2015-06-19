@@ -29,17 +29,16 @@ sourceSets {
 }
 
 dependencies {
-    compile 'org.develnext:jphp-core:0.6+' // include jphp with runtime and compiler
+    compile 'org.develnext:jphp-core:0.7+' // include jphp with runtime and compiler
 
-    compile 'org.develnext:jphp-zend-ext:0.6+' // legacy zend classes and functions
-    compile 'org.develnext:jphp-json-ext:0.6+' // json support
-    compile 'org.develnext:jphp-xml-ext:0.6+' // xml library
-    compile 'org.develnext:jphp-gdx-ext:0.6+' // libgdx wrapper
-    compile 'org.develnext:jphp-jsoup-ext:0.6+' // library for site parsing in jQuery style
-    compile 'org.develnext:jphp-mail-ext:0.6+' // for sending mail via smtp
-    compile 'org.develnext:jphp-webserver-ext:0.6+' // embedded http web server
-    compile 'org.develnext:jphp-sql-ext:0.6+' // for working with SQL databases, like PDO and JDBC
-    compile 'org.develnext:jphp-swing-ext:0.6+' // GUI library based on Swing
+    compile 'org.develnext:jphp-zend-ext:0.7+' // legacy zend classes and functions
+    compile 'org.develnext:jphp-json-ext:0.7+' // json support
+    compile 'org.develnext:jphp-xml-ext:0.7+' // xml library
+    compile 'org.develnext:jphp-gdx-ext:0.7+' // libgdx wrapper
+    compile 'org.develnext:jphp-jsoup-ext:0.7+' // library for site parsing in jQuery style
+    compile 'org.develnext:jphp-mail-ext:0.7+' // for sending mail via smtp
+    compile 'org.develnext:jphp-webserver-ext:0.7+' // embedded http web server
+    compile 'org.develnext:jphp-sql-ext:0.7+' // for working with SQL databases, like PDO and JDBC
 }
 
 mainClassName = 'php.runtime.launcher.Launcher'
@@ -100,9 +99,9 @@ sourceSets {
 }
 
 dependencies {
-    compile 'org.develnext:jphp-core:0.6+' // include jphp with runtime and compiler
+    compile 'org.develnext:jphp-core:0.7+' // include jphp with runtime and compiler
 // .....
-    compile 'org.develnext:jphp-debugger:0.6+' // add debugger
+    compile 'org.develnext:jphp-debugger:0.7+' // add debugger
 }
 
 // Add new lines:
