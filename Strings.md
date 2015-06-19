@@ -39,3 +39,7 @@ This class contains many useful methods:
 - `iconv` -> `String::encode`, `String::decode`
 - `ctype_lower` -> `String::isLower`
 - `ctype_upper` -> `String::isUpper`
+- `substr_count` -> `String::count`
+- `sprintf` -> `String::format`
+- `ucfirst` -> `String::upperFirst`
+- `lcfirst` -> `String::lowerFirst`
