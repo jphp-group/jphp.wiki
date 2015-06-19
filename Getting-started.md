@@ -6,7 +6,7 @@ This is a simple way to try JPHP.
 
 If you have not enough experience, you can download the project from this tutorial [here](https://github.com/jphp-compiler/jphp/releases/download/Downloads/jphp-get-started.zip) and run it via your console: `./gradlew run`. Note: the first run takes a time. Also use the `gradlew` command instead of `gradle` to sample things from this tutorial.
 
-## Download [Get-Started.zip](https://github.com/jphp-compiler/jphp/releases/download/Downloads/jphp-get-started.zip)
+## Download the tutorial sources - [Get-Started.zip](https://github.com/jphp-compiler/jphp/releases/download/Downloads/jphp-get-started.zip)
 
 ---
 
