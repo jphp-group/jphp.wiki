@@ -25,7 +25,7 @@ If you want to use JPHP in your applications written with Java, you can include 
 <dependency>
    <groupId>org.develnext</groupId>
    <artifactId>jphp-core</artifactId>
-   <version>0.7.0</version>
+   <version>0.7.1</version>
 </dependency>
 ```
 
