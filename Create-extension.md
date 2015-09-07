@@ -11,7 +11,7 @@ repositories {
 }
 
 dependencies {
-   compile 'org.develnext:jphp-runtime:0.6+'
+   compile 'org.develnext:jphp-runtime:0.7+'
 }
 ```
 
