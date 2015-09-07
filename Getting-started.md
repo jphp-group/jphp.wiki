@@ -1,4 +1,4 @@
-This is a simple way to try JPHP.2
+This is a simple way to try JPHP.
 
 > Before we start, you need to download and install the [Gradle distributive](https://services.gradle.org/distributions/gradle-2.3-bin.zip). Do not forget to add the gradle bin path to your PATH variable.
 
