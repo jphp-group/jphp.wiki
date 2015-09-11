@@ -5,6 +5,7 @@ Zend PHP has a few functions for working with files (or streams), these are name
 
 ```php
 use php\io\Stream;
+use php\io\FileStream;
 
 $stream = Stream::of('path/to/file', 'r');
 // or
