@@ -9,7 +9,7 @@ We will consider the second way. Create a simple jphp project via build.gradle l
 
 ```
 ext {
-    jphpVersion = "0.6.+"
+    jphpVersion = "0.7.+"
 }
 
 buildscript {
