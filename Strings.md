@@ -5,7 +5,7 @@ The all string functions and methods support Unicode like in Java.
 The JPHP has own util class for working with strings [`php\lib\String`](http://jphp-docs.readthedocs.org/en/latest/api_en/php/lib/String/), for example:
 
 *WARNING*
-If JPHP cannot find `php\lib\String` class, you use the new version of JPHP where this class has been renamed to `php\lib\Str`.
+> If JPHP cannot find `php\lib\String` class, you use the new version of JPHP where this class has been > renamed to `php\lib\Str`.
 
 ```php
 use php\lib\String;
