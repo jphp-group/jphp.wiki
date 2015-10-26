@@ -21,7 +21,7 @@ PHP 5.6: standard extension
 | ~~*array_diff_uassoc*~~ | - | - | 
 | ~~*array_diff_ukey*~~ | - | - | 
 | `array_fill` | **+** | StandardExtension | 
-| ~~*array_fill_keys*~~ | - | - | 
+| *array_fill_keys* | **+** | StandardExtension (SNAPSHOT) | 
 | `array_filter` | **+** | StandardExtension | 
 | `array_flip` | **+** | StandardExtension | 
 | ~~*array_intersect*~~ | - | - | 
@@ -44,7 +44,7 @@ PHP 5.6: standard extension
 | ~~*array_replace*~~ | - | - | 
 | ~~*array_replace_recursive*~~ | - | - | 
 | `array_reverse` | **+** | StandardExtension | 
-| ~~*array_search*~~ | - | - | 
+| `array_search` | **+** | StandardExtension (SNAPSHOT) | 
 | `array_shift` | **+** | StandardExtension | 
 | ~~*array_slice*~~ | - | - | 
 | ~~*array_splice*~~ | - | - | 
@@ -69,8 +69,8 @@ PHP 5.6: standard extension
 | `atan` | **+** | Core | 
 | `atan2` | **+** | Core | 
 | `atanh` | **+** | Core | 
-| ~~*base64_decode*~~ | - | - | 
-| ~~*base64_encode*~~ | - | - | 
+| `base64_decode` | **+** | StandardExtension | 
+| `base64_encode` | **+** | StandardExtension | 
 | `base_convert` | **+** | Core | 
 | `basename` | **+** | StandardExtension | 
 | `bin2hex` | **+** | StandardExtension | 
@@ -328,7 +328,7 @@ PHP 5.6: standard extension
 | ~~*parse_ini_file*~~ | - | - | 
 | ~~*parse_ini_string*~~ | - | - | 
 | ~~*parse_str*~~ | - | - | 
-| ~~*parse_url*~~ | - | - | 
+| `parse_url` | **+** | StandartExtension | 
 | ~~*passthru*~~ | - | - | 
 | ~~*password_get_info*~~ | - | - | 
 | ~~*password_hash*~~ | - | - | 
@@ -510,13 +510,13 @@ PHP 5.6: standard extension
 | `ucwords` | **+** | StandardExtension | 
 | ~~*uksort*~~ | - | - | 
 | ~~*umask*~~ | - | - | 
-| ~~*uniqid*~~ | - | - | 
+| `uniqid` | **+** | StandartExtension | 
 | `unlink` | **+** | StandardExtension | 
 | ~~*unpack*~~ | - | - | 
 | ~~*unregister_tick_function*~~ | - | - | 
 | `unserialize` | **+** | Core | 
-| ~~*urldecode*~~ | - | - | 
-| ~~*urlencode*~~ | - | - | 
+| `urldecode` | **+** | StandartExtension | 
+| `urlencode` | **+** | StandartExtension | 
 | ~~*usleep*~~ | - | - | 
 | ~~*usort*~~ | - | - | 
 | `var_dump` | **+** | Core | 
