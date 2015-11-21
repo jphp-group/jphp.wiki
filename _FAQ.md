@@ -1,5 +1,5 @@
 ### How to run Joomla, Drupal or another CMS on JPHP?
-> Sorry, but you cannot do it because JPHP is only a php language implementation without zend runtime libraries as PRCE, PDO, Curl, etc. We don't plan to implement these libraries.
+> Sorry, but you cannot do it because JPHP is only a php language implementation without zend runtime libraries as PCRE, PDO, Curl, etc. We don't plan to implement these libraries.
 
 ---
 
