@@ -26,6 +26,7 @@ public class Olala extends BaseObject {
 ```
 
 This class will be converted to:
+
 ```php
 <?php
 namespace Some\NamespaceName;
@@ -140,6 +141,7 @@ class ClassName
 #### Properties (Fields)
 
 Java code:
+
 ```java
     ...
     @Property
@@ -148,6 +150,7 @@ Java code:
 ```
 
 Will be convert to:
+
 ```php
    ...
    public $value = 23;
@@ -155,6 +158,7 @@ Will be convert to:
 ```
 
 You can create getters and setters:
+
 ```java
     private String field = "fieldValue";
 
@@ -171,6 +175,7 @@ You can create getters and setters:
 ```
 
 Will be convert to:
+
 ```php
    ...
    public $fieldName; 
