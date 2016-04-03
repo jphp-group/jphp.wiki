@@ -25,7 +25,7 @@ If you want to use JPHP in your applications written with Java, you can include 
 <dependency>
    <groupId>org.develnext</groupId>
    <artifactId>jphp-core</artifactId>
-   <version>0.7.1</version>
+   <version>0.8.0</version>
 </dependency>
 ```
 
@@ -39,6 +39,8 @@ JPHP has additional extensions for XML, GUI, etc. You can include it via changin
 - `jphp-mail-ext` - sending mail via smtp
 - `jphp-webserver-ext` - http web server based on jetty/tomcat and spring mvc
 - `jphp-sql-ext` - for SQL databases, like PDO, JDBC, etc.
+- `jphp-orientdb-ext` - for OrientDB (embedded, like MongoDB).
+- `jphp-compress-ext` - for reading and writing zip, tar, jar archives.
 
 ### Using with Gradle
 
@@ -48,6 +50,6 @@ repositories {
 }
 
 dependencies {
-  compile 'org.develnext:jphp-core:0.7.+'
+  compile 'org.develnext:jphp-core:0.8.+'
 }
 ```
