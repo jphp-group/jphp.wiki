@@ -35,16 +35,18 @@ sourceSets {
 }
 
 dependencies {
-    compile 'org.develnext:jphp-core:0.7+' // include jphp with runtime and compiler
+    compile 'org.develnext:jphp-core:0.8+' // include jphp with runtime and compiler
 
-    compile 'org.develnext:jphp-zend-ext:0.7+' // legacy zend classes and functions
-    compile 'org.develnext:jphp-json-ext:0.7+' // json support
-    compile 'org.develnext:jphp-xml-ext:0.7+' // xml library
-    compile 'org.develnext:jphp-gdx-ext:0.7+' // libgdx wrapper
-    compile 'org.develnext:jphp-jsoup-ext:0.7+' // library for site parsing in jQuery style
-    compile 'org.develnext:jphp-mail-ext:0.7+' // for sending mail via smtp
-    compile 'org.develnext:jphp-webserver-ext:0.7+' // embedded http web server
-    compile 'org.develnext:jphp-sql-ext:0.7+' // for working with SQL databases, like PDO and JDBC
+    // optional
+    compile 'org.develnext:jphp-zend-ext:0.8+' // legacy zend classes and functions
+    compile 'org.develnext:jphp-json-ext:0.8+' // json support
+    compile 'org.develnext:jphp-xml-ext:0.8+' // xml library
+    compile 'org.develnext:jphp-jsoup-ext:0.8+' // library for site parsing in jQuery style
+    compile 'org.develnext:jphp-mail-ext:0.8+' // for sending mail via smtp
+    compile 'org.develnext:jphp-webserver-ext:0.8+' // embedded http web server
+    compile 'org.develnext:jphp-sql-ext:0.8+' // for working with SQL databases, like PDO and JDBC
+    compile 'org.develnext:jphp-orientdb-ext:0.8+' // for OrientDB embedded (like MongoDB)
+    compile 'org.develnext:jphp-compress-ext:0.8+' // for read and write tar, zip, jar archives.
 }
 
 mainClassName = 'php.runtime.launcher.Launcher'
@@ -105,9 +107,9 @@ sourceSets {
 }
 
 dependencies {
-    compile 'org.develnext:jphp-core:0.7+' // include jphp with runtime and compiler
+    compile 'org.develnext:jphp-core:0.8+' // include jphp with runtime and compiler
 // .....
-    compile 'org.develnext:jphp-debugger:0.7+' // add debugger
+    compile 'org.develnext:jphp-debugger:0.8+' // add debugger
 }
 
 // Add new lines:
