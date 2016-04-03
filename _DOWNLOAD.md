@@ -1,9 +1,10 @@
-You do not need to download something to try JPHP!
+You do not need to download something to try JPHP! 
 
 ---
 
+
 - Install JDK or JRE ([here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html))
-- Download Gradle, unzip and add the gradle bin path to the `PATH` variable
+- (Optinal) Download Gradle, unzip and add the gradle bin path to the `PATH` variable
 - Write `build.gradle` as shown [here](/wiki/Getting-started) and follow the instructions.
 
 ---
