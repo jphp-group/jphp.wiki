@@ -11,7 +11,7 @@ You do not need to download something to try JPHP!
 
 ### Using with Maven
 
-> [ ![Download](https://api.bintray.com/packages/dim-s/maven/jphp-compiler/images/download.svg) ](https://bintray.com/dim-s/maven/jphp-compiler/_latestVersion)
+> [![Download](https://jitpack.io/v/org.develnext/jphp.svg)](https://jitpack.io/#org.develnext/jphp)
 
 If you want to use JPHP in your applications written with Java, you can include it via Maven:
 
