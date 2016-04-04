@@ -98,7 +98,7 @@ JPHP supports the xdebug protocol for debugging scripts. You need to change a li
  apply plugin: 'application'
 
 repositories {
-    jcenter()
+    maven { url "https://jitpack.io" }
     mavenCentral()
 }
 
@@ -107,9 +107,9 @@ sourceSets {
 }
 
 dependencies {
-    compile 'org.develnext:jphp-core:0.8+' // include jphp with runtime and compiler
+    compile 'org.develnext.jphp:jphp-core:0.8+' // include jphp with runtime and compiler
 // .....
-    compile 'org.develnext:jphp-debugger:0.8+' // add debugger
+    compile 'org.develnext.jphp:jphp-debugger:0.8+' // add debugger
 }
 
 // Add new lines:
