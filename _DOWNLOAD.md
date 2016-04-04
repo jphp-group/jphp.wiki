@@ -18,9 +18,9 @@ If you want to use JPHP in your applications written with Java, you can include 
 ```xml
 <!-- Add the JCenter Repository -->
 <repository>
-   <id>central</id>
-   <name>bintray</name>
-   <url>http://jcenter.bintray.com</url>
+   <id>jitpack</id>
+   <name>jitpack</name>
+   <url>https://jitpack.io</url>
 </repository>
 
 <dependency>
@@ -47,7 +47,7 @@ JPHP has additional extensions for XML, GUI, etc. You can include it via changin
 
 ```groovy
 repositories {
-  jcenter();
+  maven { url "https://jitpack.io" }
 }
 
 dependencies {
