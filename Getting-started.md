@@ -26,7 +26,7 @@ src/
 apply plugin: 'application'
 
 repositories {
-    jcenter()
+    maven { url "https://jitpack.io" }
     mavenCentral()
 }
 
