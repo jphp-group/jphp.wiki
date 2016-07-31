@@ -4,6 +4,8 @@
 PHP 5.6: standard extension
 -----------------
 
+> This information is only valid for the latest version (SNAPSHOT) of JPHP.
+
 ### Functions
 
 | Function name | JPHP | Extension |
@@ -189,7 +191,7 @@ PHP 5.6: standard extension
 | `get_magic_quotes_runtime` | **+** | Core | 
 | ~~*get_meta_tags*~~ | - | - | 
 | `getcwd` | **+** | Zend | 
-| ~~*getenv*~~ | - | - | 
+| `getenv` | **+** | Zend | 
 | ~~*gethostbyaddr*~~ | - | - | 
 | ~~*gethostbyname*~~ | - | - | 
 | ~~*gethostbynamel*~~ | - | - | 
@@ -359,7 +361,7 @@ PHP 5.6: standard extension
 | ~~*proc_get_status*~~ | - | - | 
 | ~~*proc_open*~~ | - | - | 
 | ~~*proc_terminate*~~ | - | - | 
-| ~~*putenv*~~ | - | - | 
+| `putenv` | **+** | Zend | 
 | ~~*quoted_printable_decode*~~ | - | - | 
 | ~~*quoted_printable_encode*~~ | - | - | 
 | `quotemeta` | **+** | StandardExtension | 
