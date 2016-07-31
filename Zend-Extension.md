@@ -138,12 +138,12 @@ PHP 5.6: standard extension
 | `expm1` | **+** | Core | 
 | `extract` | **+** | Core | 
 | ~~*ezmlm_hash*~~ | - | - | 
-| ~~*fclose*~~ | - | - | 
-| ~~*feof*~~ | - | - | 
+| `fclose` | **+** | FileExtension | 
+| `feof` | **+** | FileExtension | 
 | ~~*fflush*~~ | - | - | 
-| ~~*fgetc*~~ | - | - | 
+| `fgetc` | **+** | FileExtension | 
 | ~~*fgetcsv*~~ | - | - | 
-| ~~*fgets*~~ | - | - | 
+| `fgets` | **+** | FileExtension | 
 | ~~*fgetss*~~ | - | - | 
 | `file` | **+** | StandardExtension | 
 | `file_exists` | **+** | StandardExtension | 
