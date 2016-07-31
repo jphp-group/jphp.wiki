@@ -188,7 +188,7 @@ PHP 5.6: standard extension
 | `get_magic_quotes_gpc` | **+** | Core | 
 | `get_magic_quotes_runtime` | **+** | Core | 
 | ~~*get_meta_tags*~~ | - | - | 
-| ~~*getcwd*~~ | - | - | 
+| `getcwd` | **+** | Zend | 
 | ~~*getenv*~~ | - | - | 
 | ~~*gethostbyaddr*~~ | - | - | 
 | ~~*gethostbyname*~~ | - | - | 
