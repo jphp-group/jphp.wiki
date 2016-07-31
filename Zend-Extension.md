@@ -17,7 +17,7 @@ PHP 5.6: standard extension
 | `array_chunk` | **+** | StandardExtension | 
 | `array_column` | **+** | StandardExtension | 
 | `array_combine` | **+** | StandardExtension | 
-| `array_count_values` | **+** | StandardExtension | 
+| `array_count_values` | **+** | StandardExtension |
 | ~~*array_diff*~~ | - | - | 
 | ~~*array_diff_assoc*~~ | - | - | 
 | ~~*array_diff_key*~~ | - | - | 
