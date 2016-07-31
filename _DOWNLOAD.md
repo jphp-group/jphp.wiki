@@ -1,8 +1,3 @@
-You do not need to download something to try JPHP! 
-
----
-
-
 - Install JDK or JRE ([here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html))
 - (Optinal) Download Gradle, unzip and add the gradle bin path to the `PATH` variable
 - Write `build.gradle` as shown [here](/wiki/Getting-started) and follow the instructions.
@@ -53,4 +48,22 @@ repositories {
 dependencies {
   compile 'org.develnext.jphp:jphp-core:0.8.+'
 }
+```
+
+### Using SNAPSHOT version
+
+Use our maven repository to import a new snapshot version of JPHP and its modules. Last version is `0.9.0-SNAPSHOT`.
+
+```xml
+<repository>
+   <id>DevelNext Repo</id>
+   <url>http://maven.develnext.org</url>
+</repository>
+
+
+<dependency>
+   <groupId>org.develnext.jphp</groupId>
+   <artifactId>jphp-core</artifactId>
+   <version>0.9.0-SNAPSHOT</version>
+</dependency>
 ```
