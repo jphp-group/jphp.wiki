@@ -21,7 +21,7 @@ PHP 5.6: standard extension
 | ~~*array_diff_uassoc*~~ | - | - | 
 | ~~*array_diff_ukey*~~ | - | - | 
 | `array_fill` | **+** | StandardExtension | 
-| *array_fill_keys* | **+** | StandardExtension (SNAPSHOT) | 
+| `array_fill_keys` | **+** | StandardExtension | 
 | `array_filter` | **+** | StandardExtension | 
 | `array_flip` | **+** | StandardExtension | 
 | ~~*array_intersect*~~ | - | - | 
@@ -414,10 +414,10 @@ PHP 5.6: standard extension
 | `sscanf` | **+** | StandardExtension | 
 | ~~*stat*~~ | - | - | 
 | ~~*str_getcsv*~~ | - | - | 
-| ~~*str_ireplace*~~ | - | - | 
+| `str_ireplace` | **+** | StandardExtension (SNAPSHOT) | 
 | `str_pad` | **+** | StandardExtension | 
 | `str_repeat` | **+** | StandardExtension | 
-| ~~*str_replace*~~ | - | - | 
+| `str_replace` | **+** | StandardExtension (SNAPSHOT) | 
 | `str_rot13` | **+** | StandardExtension | 
 | `str_shuffle` | **+** | StandardExtension | 
 | `str_split` | **+** | StandardExtension | 
