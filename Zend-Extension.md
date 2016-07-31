@@ -58,7 +58,7 @@ PHP 5.6: standard extension
 | ~~*array_uintersect*~~ | - | - | 
 | ~~*array_uintersect_assoc*~~ | - | - | 
 | ~~*array_uintersect_uassoc*~~ | - | - | 
-| ~~*array_unique*~~ | - | - | 
+| `array_unique` | **+** | StandardExtension (SNAPSHOT) | 
 | `array_unshift` | **+** | StandardExtension | 
 | `array_values` | **+** | StandardExtension | 
 | `array_walk` | **+** | StandardExtension | 
