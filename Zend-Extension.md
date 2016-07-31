@@ -261,7 +261,7 @@ PHP 5.6: standard extension
 | `is_long` | **+** | Core | 
 | `is_nan` | **+** | Core | 
 | `is_null` | **+** | Core | 
-| ~~*is_numeric*~~ | - | - | 
+| `is_numeric` | **+** | Core | 
 | `is_object` | **+** | Core | 
 | `is_readable` | **+** | StandardExtension | 
 | `is_real` | **+** | Core | 
