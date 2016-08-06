@@ -22,7 +22,7 @@ PHP 5.6: standard extension
 | `array_count_values` | **+** | StandardExtension |
 | `array_diff` | **+** | Zend | 
 | `array_diff_assoc` | **+** | Zend | 
-| ~~*array_diff_key*~~ | - | - | 
+| `array_diff_key` | **+** | Zend | 
 | ~~*array_diff_uassoc*~~ | - | - | 
 | ~~*array_diff_ukey*~~ | - | - | 
 | `array_fill` | **+** | StandardExtension | 
