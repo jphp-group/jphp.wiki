@@ -153,11 +153,11 @@ PHP 5.6: standard extension
 | `file_put_contents` | **+** | StandardExtension | 
 | `fileatime` | **+** | StandardExtension | 
 | `filectime` | **+** | StandardExtension | 
-| ~~*filegroup*~~ | - | - | 
+| `filegroup` | **+** | Zend | 
 | ~~*fileinode*~~ | - | - | 
 | `filemtime` | **+** | StandardExtension | 
-| ~~*fileowner*~~ | - | - | 
-| ~~*fileperms*~~ | - | - | 
+| `fileowner` | **+** | Zend | 
+| `fileperms` | **+** | Zend | 
 | `filesize` | **+** | StandardExtension | 
 | `filetype` | **+** | StandardExtension | 
 | `floatval` | **+** | Core | 
