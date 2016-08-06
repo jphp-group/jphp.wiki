@@ -51,7 +51,7 @@ PHP 5.6: standard extension
 | `array_reverse` | **+** | StandardExtension | 
 | `array_search` | **+** | StandardExtension (SNAPSHOT) | 
 | `array_shift` | **+** | StandardExtension | 
-| ~~*array_slice*~~ | - | - | 
+| `array_slice` | **+** | Zend | 
 | ~~*array_splice*~~ | - | - | 
 | `array_sum` | **+** | StandardExtension | 
 | `array_udiff` | **+** | Zend | 
