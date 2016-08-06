@@ -46,7 +46,7 @@ PHP 5.6: standard extension
 | `array_push` | **+** | StandardExtension | 
 | `array_rand` | **+** | StandardExtension | 
 | `array_reduce` | **+** | StandardExtension | 
-| ~~*array_replace*~~ | - | - | 
+| `array_replace` | **+** | Zend | 
 | ~~*array_replace_recursive*~~ | - | - | 
 | `array_reverse` | **+** | StandardExtension | 
 | `array_search` | **+** | StandardExtension (SNAPSHOT) | 
