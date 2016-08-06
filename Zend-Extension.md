@@ -305,8 +305,8 @@ PHP 5.6: standard extension
 | `mt_getrandmax` | **+** | Core | 
 | `mt_rand` | **+** | Core | 
 | `mt_srand` | **+** | Core | 
-| ~~*natcasesort*~~ | - | - | 
-| ~~*natsort*~~ | - | - | 
+| `natcasesort` | **+** | Zend | 
+| `natsort` | **+** | Zend | 
 | `next` | **+** | StandardExtension | 
 | `nl2br` | **+** | StandardExtension | 
 | `number_format` | **+** | StandardExtension | 
