@@ -20,8 +20,8 @@ PHP 5.6: standard extension
 | `array_column` | **+** | StandardExtension | 
 | `array_combine` | **+** | StandardExtension | 
 | `array_count_values` | **+** | StandardExtension |
-| ~~*array_diff*~~ | - | - | 
-| ~~*array_diff_assoc*~~ | - | - | 
+| `array_diff` | **+** | Zend | 
+| `array_diff_assoc` | **+** | Zend | 
 | ~~*array_diff_key*~~ | - | - | 
 | ~~*array_diff_uassoc*~~ | - | - | 
 | ~~*array_diff_ukey*~~ | - | - | 
@@ -54,8 +54,8 @@ PHP 5.6: standard extension
 | ~~*array_slice*~~ | - | - | 
 | ~~*array_splice*~~ | - | - | 
 | `array_sum` | **+** | StandardExtension | 
-| ~~*array_udiff*~~ | - | - | 
-| ~~*array_udiff_assoc*~~ | - | - | 
+| `array_udiff` | **+** | Zend | 
+| `array_udiff_assoc` | **+** | Zend | 
 | ~~*array_udiff_uassoc*~~ | - | - | 
 | ~~*array_uintersect*~~ | - | - | 
 | ~~*array_uintersect_assoc*~~ | - | - | 
