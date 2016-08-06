@@ -65,10 +65,10 @@ PHP 5.6: standard extension
 | `array_values` | **+** | StandardExtension | 
 | `array_walk` | **+** | StandardExtension | 
 | `array_walk_recursive` | **+** | StandardExtension | 
-| ~~*arsort*~~ | - | - | 
+| `arsort` | **+** | Zend | 
 | `asin` | **+** | Core | 
 | `asinh` | **+** | Core | 
-| ~~*asort*~~ | - | - | 
+| `asort` | **+** | Zend | 
 | ~~*assert*~~ | - | - | 
 | ~~*assert_options*~~ | - | - | 
 | `atan` | **+** | Core | 
@@ -385,7 +385,7 @@ PHP 5.6: standard extension
 | ~~*rewinddir*~~ | - | - | 
 | `rmdir` | **+** | StandardExtension | 
 | `round` | **+** | Core | 
-| ~~*rsort*~~ | - | - | 
+| `rsort` | **+** | Zend | 
 | `rtrim` | **+** | StandardExtension | 
 | ~~*scandir*~~ | - | - | 
 | `serialize` | **+** | Core | 
@@ -411,7 +411,7 @@ PHP 5.6: standard extension
 | ~~*socket_get_status*~~ | - | - | 
 | ~~*socket_set_blocking*~~ | - | - | 
 | ~~*socket_set_timeout*~~ | - | - | 
-| ~~*sort*~~ | - | - | 
+| `sort` | **+** | Zend | 
 | `soundex` | **+** | StandardExtension | 
 | `sprintf` | **+** | StandardExtension | 
 | `sqrt` | **+** | Core | 
