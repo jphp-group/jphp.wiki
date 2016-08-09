@@ -505,8 +505,9 @@ PHP 5.6: standard extension
 | `tan` | **+** | Core | 
 | `tanh` | **+** | Core | 
 | `tempnam` | **+** | StandardExtension | 
-| ~~*time_nanosleep*~~ | - | - | 
-| ~~*time_sleep_until*~~ | - | - | 
+| `time` | **+** | Core |
+| `time_nanosleep` | **+** | Core | 
+| `time_sleep_until` | **+** | Core | 
 | ~~*tmpfile*~~ | - | - | 
 | `touch` | **+** | StandardExtension | 
 | `trim` | **+** | StandardExtension | 
