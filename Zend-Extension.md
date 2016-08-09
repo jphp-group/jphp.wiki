@@ -522,7 +522,7 @@ PHP 5.6: standard extension
 | `unserialize` | **+** | Core | 
 | `urldecode` | **+** | StandartExtension | 
 | `urlencode` | **+** | StandartExtension | 
-| ~~*usleep*~~ | - | - | 
+| `usleep` | **+** | Zend | 
 | `usort` | **+** | Zend | 
 | `var_dump` | **+** | Core | 
 | `var_export` | **+** | Core | 
