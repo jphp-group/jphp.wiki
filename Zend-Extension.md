@@ -344,9 +344,9 @@ PHP 5.6: standard extension
 | ~~*pfsockopen*~~ | - | - | 
 | ~~*php_ini_loaded_file*~~ | - | - | 
 | ~~*php_ini_scanned_files*~~ | - | - | 
-| ~~*php_sapi_name*~~ | - | - | 
+| `php_sapi_name` | **+** | Zend | 
 | ~~*php_strip_whitespace*~~ | - | - | 
-| ~~*php_uname*~~ | - | - | 
+| `php_uname` | **+** | Zend | 
 | ~~*phpcredits*~~ | - | - | 
 | ~~*phpinfo*~~ | - | - | 
 | `phpversion` | **+** | Core | 
