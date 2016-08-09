@@ -513,7 +513,7 @@ PHP 5.6: standard extension
 | ~~*uasort*~~ | - | - | 
 | `ucfirst` | **+** | StandardExtension | 
 | `ucwords` | **+** | StandardExtension | 
-| ~~*uksort*~~ | - | - | 
+| `uksort` | **+** | Zend | 
 | ~~*umask*~~ | - | - | 
 | `uniqid` | **+** | StandartExtension | 
 | `unlink` | **+** | StandardExtension | 
@@ -523,7 +523,7 @@ PHP 5.6: standard extension
 | `urldecode` | **+** | StandartExtension | 
 | `urlencode` | **+** | StandartExtension | 
 | ~~*usleep*~~ | - | - | 
-| ~~*usort*~~ | - | - | 
+| `usort` | **+** | Zend | 
 | `var_dump` | **+** | Core | 
 | `var_export` | **+** | Core | 
 | ~~*version_compare*~~ | - | - | 
