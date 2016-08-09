@@ -368,8 +368,8 @@ PHP 5.6: standard extension
 | `rad2deg` | **+** | Core | 
 | `rand` | **+** | Core | 
 | `range` | **+** | StandardExtension | 
-| ~~*rawurldecode*~~ | - | - | 
-| ~~*rawurlencode*~~ | - | - | 
+| `rawurldecode` | **+** | Zend | 
+| `rawurlencode` | **+** | Zend | 
 | ~~*readdir*~~ | - | - | 
 | `readfile` | **+** | StandardExtension | 
 | ~~*readlink*~~ | - | - | 
