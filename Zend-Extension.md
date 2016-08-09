@@ -276,8 +276,8 @@ PHP 5.6: standard extension
 | `join` | **+** | StandardExtension | 
 | `key` | **+** | StandardExtension | 
 | `key_exists` | **+** | StandardExtension | 
-| ~~*krsort*~~ | - | - | 
-| ~~*ksort*~~ | - | - | 
+| `krsort` | **+** | Zend | 
+| `ksort` | **+** | Zend | 
 | `lcfirst` | **+** | StandardExtension | 
 | `lcg_value` | **+** | Core | 
 | `levenshtein` | **+** | StandardExtension | 
