@@ -510,7 +510,7 @@ PHP 5.6: standard extension
 | ~~*tmpfile*~~ | - | - | 
 | `touch` | **+** | StandardExtension | 
 | `trim` | **+** | StandardExtension | 
-| ~~*uasort*~~ | - | - | 
+| `uasort` | **+** | Zend | 
 | `ucfirst` | **+** | StandardExtension | 
 | `ucwords` | **+** | StandardExtension | 
 | `uksort` | **+** | Zend | 
