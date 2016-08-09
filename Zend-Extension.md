@@ -479,8 +479,8 @@ PHP 5.6: standard extension
 | `stripos` | **+** | StandardExtension | 
 | `stripslashes` | **+** | StandardExtension | 
 | `stristr` | **+** | StandardExtension | 
-| ~~*strnatcasecmp*~~ | - | - | 
-| ~~*strnatcmp*~~ | - | - | 
+| `strnatcasecmp` | **+** | Zend | 
+| `strnatcmp` | **+** | Zend | 
 | `strpbrk` | **+** | StandardExtension | 
 | `strpos` | **+** | StandardExtension | 
 | `strrchr` | **+** | StandardExtension | 
