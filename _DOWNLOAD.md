@@ -46,7 +46,7 @@ repositories {
 }
 
 dependencies {
-  compile 'org.develnext.jphp:jphp-core:0.8.+'
+  compile 'org.develnext.jphp:jphp-core:0.9.+'
 }
 ```
 
