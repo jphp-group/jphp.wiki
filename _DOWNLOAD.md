@@ -21,7 +21,7 @@ If you want to use JPHP in your applications written with Java, you can include 
 <dependency>
    <groupId>org.develnext.jphp</groupId>
    <artifactId>jphp-core</artifactId>
-   <version>0.8.0</version>
+   <version>0.9.1</version>
 </dependency>
 ```
 
@@ -64,6 +64,6 @@ Use our maven repository to import a new snapshot version of JPHP and its module
 <dependency>
    <groupId>org.develnext.jphp</groupId>
    <artifactId>jphp-core</artifactId>
-   <version>0.9.0-SNAPSHOT</version>
+   <version>0.9.2-SNAPSHOT</version>
 </dependency>
 ```
