@@ -49,7 +49,7 @@ dependencies {
 
 ### Using SNAPSHOT version
 
-Use our maven repository to import a new snapshot version of JPHP and its modules. Last version is `0.9.0-SNAPSHOT`.
+Use our maven repository to import a new snapshot version of JPHP and its modules. Last version is `0.9.2-SNAPSHOT`.
 
 ```xml
 <repository>
