@@ -33,10 +33,8 @@ JPHP has additional extensions for XML, GUI, etc. You can include it via changin
 - `jphp-zend-ext` - zend functions and classes
 - `jphp-jsoup-ext` - jsoup wrapper for parsing sites
 - `jphp-mail-ext` - sending mail via smtp
-- `jphp-webserver-ext` - http web server based on jetty/tomcat and spring mvc
+- `jphp-httpserver-ext` - http web server based on jetty/tomcat and spring mvc
 - `jphp-sql-ext` - for SQL databases, like PDO, JDBC, etc.
-- `jphp-orientdb-ext` - for OrientDB (embedded, like MongoDB).
-- `jphp-compress-ext` - for reading and writing zip, tar, jar archives.
 
 ### Using with Gradle
 
