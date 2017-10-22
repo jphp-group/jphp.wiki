@@ -28,7 +28,6 @@ If you want to use JPHP in your applications written with Java, you can include 
 JPHP has additional extensions for XML, GUI, etc. You can include it via changing `artifactId`:
 
 - `jphp-xml-ext` - XML
-- `jphp-swing-ext` - GUI, Swing
 - `jphp-json-ext` - JSON
 - `jphp-zend-ext` - zend functions and classes
 - `jphp-jsoup-ext` - jsoup wrapper for parsing sites
