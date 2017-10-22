@@ -34,20 +34,38 @@ sourceSets {
     main.resources.srcDirs = ['src']
 }
 
+def version = '0.9.1'
+
 dependencies {
-    compile 'org.develnext.jphp:jphp-core:0.9.+' // include jphp with runtime and compiler
+    compile "org.develnext.jphp:jphp-core:${version}" // include jphp with runtime and compiler
 
     // optional
-    compile 'org.develnext.jphp:jphp-zend-ext:0.9.+' // legacy zend classes and functions
-    compile 'org.develnext.jphp:jphp-json-ext:0.9.+' // json support
-    compile 'org.develnext.jphp:jphp-xml-ext:0.9.+' // xml library
-    compile 'org.develnext.jphp:jphp-jsoup-ext:0.9.+' // library for site parsing in jQuery style
-    compile 'org.develnext.jphp:jphp-mail-ext:0.9.+' // for sending mail via smtp
-    compile 'org.develnext.jphp:jphp-httpserver-ext:0.9.+' // embedded http web server
-    compile 'org.develnext.jphp:jphp-sql-ext:0.9.+' // for working with SQL databases, like PDO and JDBC
+    compile "org.develnext.jphp:jphp-zend-ext:${version}" // legacy zend classes and functions
+    compile "org.develnext.jphp:jphp-json-ext:${version}" // json support
+    compile "org.develnext.jphp:jphp-xml-ext:${version}" // xml library
+    compile "org.develnext.jphp:jphp-jsoup-ext:${version}" // library for site parsing in jQuery style
+    compile "org.develnext.jphp:jphp-mail-ext:${version}" // for sending mail via smtp
+    compile "org.develnext.jphp:jphp-sql-ext:${version}" // for working with SQL databases, like PDO and JDBC
+    compile "org.develnext.jphp:jphp-git-ext:${version}" // for working with Git repositories
+
+    compile "org.develnext.jphp:jphp-debugger:${version}" // JPHP debugger (xdebug)
 }
 
-mainClassName = 'php.runtime.launcher.Launcher'
+task wrapper(type: Wrapper) {
+    gradleVersion = '3.4'
+}
+
+run {
+    mainClassName = 'php.runtime.launcher.Launcher'
+    jvmArgs += ["-Dfile.encoding=UTF-8"]
+}
+
+task debug(dependsOn: run.dependsOn) {
+    doFirst {
+        run.jvmArgs += ["-Djphp.debug=true", "-Djphp.config=debug.conf"]
+        run.execute()
+    }
+}
 ```
 
 **3. Write any php code in the `JPHP-INF/.bootstrap.php`**:
