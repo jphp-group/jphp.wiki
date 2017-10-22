@@ -1,6 +1,5 @@
 - [Installation](Installation)
     - [Getting started](Getting-started)
-    - [Creating JAR](Creating-JAR)
     - [IntelliJ IDEA](Installation-IntelliJ-IDEA)
     - [Debugging](Debugging)
 - [Migration Guide](Migration-Guide)
