@@ -9,7 +9,7 @@ The JPHP has own util class for working with iterators and arrays [`php\lib\Item
 
 **Why Items?**
 
-We cannot use `Array` because the all methods work with not only arrays, `List` because it's a lexer keyword, `Arr` because it's an ugly reduction of the `Array` word, `Collection` - it's too long word. 
+We cannot use `Array` because all methods work with not only arrays, `List` because it's a lexer keyword, `Arr` because it's an ugly reduction of the `Array` word, `Collection` - it's too long word. 
 
 ```php
 use php\lib\Items;
@@ -38,7 +38,7 @@ $keys = array_keys($array);
 - `array_map` -> `Flow::of($array)->map()`
 - `array_filter` -> `Flow::of($array)->find()`, `Flow::of($array)->findOne()`
 - `array_reduce` -> `Flow::of($array)->reduce()`
-- `array_merge` -> `Flow::of($array1)->appand($array2)->appand(array3)->toArray()`
+- `array_merge` -> `Flow::of($array1)->append($array2)->append(array3)->toArray()`
 - `???, foreach` -> `Flow::of(...)->each()`, `Flow::of(...)->eachSlice`
 - `array_keys` -> `Flow::of(...)->keys()`
 - `LimitIterator, array_filter` -> `Flow::of(...)->limit($n)`
